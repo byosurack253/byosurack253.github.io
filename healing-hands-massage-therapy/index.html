@@ -1,0 +1,406 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>Healing Hands Massage Therapy — Demo Homepage</title>
+<meta name="description" content="Demo draft homepage for Healing Hands Massage Therapy in Edgewood, WA. Swedish and deep tissue massage with aromatherapy and cupping enhancements. Book on Vagaro or call (253) 948-6594.">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Healing Hands Massage Therapy — Demo Homepage">
+<meta property="og:description" content="Demo draft homepage for Healing Hands Massage Therapy in Edgewood, WA. Swedish and deep tissue massage with aromatherapy and cupping enhancements. Book on Vagaro or call (253) 948-6594.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Healing Hands Massage Therapy",
+  "description": "Swedish and deep tissue massage with aromatherapy and cupping enhancements, by appointment in Edgewood, WA.",
+  "telephone": "+1-253-948-6594",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "2121 Meridian Ave E #9",
+    "addressLocality": "Edgewood",
+    "addressRegion": "WA",
+    "postalCode": "98371",
+    "addressCountry": "US"
+  },
+  "openingHoursSpecification": [
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": "Tuesday", "opens": "12:30", "closes": "18:30"},
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": "Thursday", "opens": "12:30", "closes": "17:30"},
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "13:00", "closes": "19:30"}
+  ],
+  "sameAs": ["https://www.vagaro.com/kristinshealinghands"],
+  "makesOffer": [
+    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Swedish Massage"}},
+    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Deep Tissue Massage"}},
+    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Aromatherapy Enhancement"}},
+    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Cupping Enhancement"}}
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#eef2ec; --surface:#f8faf6; --surface2:#e2eadf; --ink:#1d2b26; --muted:#54665d;
+  --deep:#1e3a32; --deep2:#2a5244; --accent:#7fa88f; --accent-ink:#ffffff; --gold:#b08a4f;
+  --line:#c9d6c8; --demo-bg:#1d2b26; --demo-ink:#f2e8cf;
+  --shadow:0 18px 44px rgba(30,58,50,.14);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#101a16; --surface:#17241f; --surface2:#1e3028; --ink:#e8efe9; --muted:#a9bcb0;
+    --deep:#0c1713; --deep2:#22463a; --accent:#8fbc9f; --accent-ink:#0e1c16; --gold:#c9a66b;
+    --line:#2c4238; --demo-bg:#e8dcc0; --demo-ink:#2a2113;
+    --shadow:0 18px 44px rgba(0,0,0,.4);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto} *{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Outfit",system-ui,-apple-system,sans-serif;font-size:17px;line-height:1.6;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:"Marcellus",Georgia,serif;font-weight:400;line-height:1.15;margin:0}
+p{margin:0}
+
+/* Demo label */
+.demo-bar{background:var(--demo-bg);color:var(--demo-ink);text-align:center;padding:10px 16px;font-size:.86rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+.demo-bar span{font-weight:400;text-transform:none;letter-spacing:0;opacity:.9}
+
+/* Header */
+header{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.header-in{display:flex;align-items:center;justify-content:space-between;gap:14px;padding-top:12px;padding-bottom:12px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;min-height:44px}
+.mark{width:44px;height:44px;flex:0 0 44px;border-radius:50%;background:var(--deep2);display:grid;place-items:center}
+.brand-name{font-family:"Marcellus",Georgia,serif;font-size:1.12rem;line-height:1.1}
+.brand-sub{font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+nav{display:flex;gap:4px;align-items:center}
+nav a{text-decoration:none;padding:10px 12px;border-radius:999px;font-weight:500;font-size:.95rem;min-height:44px;display:inline-flex;align-items:center}
+nav a:hover{background:var(--surface2)}
+.nav-call{background:var(--deep2);color:#fff!important;padding:10px 18px!important}
+@media(max-width:640px){nav a:not(.nav-call){display:none} .brand-sub{display:none}}
+
+/* Hero */
+.hero{background:radial-gradient(900px 480px at 85% -10%,color-mix(in srgb,var(--accent) 34%,transparent),transparent 60%),linear-gradient(160deg,var(--deep) 0%,var(--deep2) 100%);color:#eef4ee;overflow:hidden}
+.hero-in{display:grid;grid-template-columns:1.15fr .85fr;gap:36px;align-items:center;padding-top:64px;padding-bottom:72px}
+.eyebrow{letter-spacing:.26em;text-transform:uppercase;font-size:.78rem;color:#bcd6c2;margin-bottom:16px}
+.hero h1{font-size:clamp(2.5rem,6vw,4.1rem);margin-bottom:18px}
+.hero h1 em{font-style:normal;color:#cfe3d2}
+.hero-lede{font-size:1.14rem;color:#d8e6da;max-width:34rem;margin-bottom:28px}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:52px;padding:13px 26px;border-radius:999px;text-decoration:none;font-weight:600;font-size:1rem;transition:transform .15s ease,background .15s ease}
+.btn:active{transform:scale(.98)}
+.btn-primary{background:#e9dcc0;color:#2a2113}
+.btn-primary:hover{background:#f4ead2}
+.btn-ghost{border:1.5px solid rgba(238,244,238,.55);color:#eef4ee}
+.btn-ghost:hover{background:rgba(238,244,238,.12)}
+.hero-meta{margin-top:26px;display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid rgba(238,244,238,.35);border-radius:999px;padding:6px 14px;font-size:.88rem;color:#d8e6da}
+.hero-art{display:grid;place-items:center}
+.hero-card{background:rgba(248,250,246,.07);border:1px solid rgba(238,244,238,.22);border-radius:26px;padding:34px 30px;text-align:center;max-width:340px;width:100%}
+.hero-card .big-mark{width:128px;height:128px;margin:0 auto 18px;border-radius:50%;background:rgba(238,244,238,.1);display:grid;place-items:center}
+.hero-card h2{font-size:1.5rem;margin-bottom:6px}
+.hero-card p{color:#c6dac9;font-size:.94rem}
+.proposal-note{margin-top:16px;font-size:.8rem;color:#a9c4ae;border-top:1px solid rgba(238,244,238,.2);padding-top:14px}
+@media(max-width:820px){.hero-in{grid-template-columns:1fr;padding-top:46px;padding-bottom:54px}.hero-art{order:-1}.hero-card{max-width:100%;padding:24px}.hero-card .big-mark{width:88px;height:88px;margin-bottom:12px}}
+
+/* Sections */
+section{padding:64px 0}
+.sec-head{max-width:42rem;margin-bottom:36px}
+.sec-head .eyebrow{color:var(--gold)}
+.sec-head h2{font-size:clamp(1.9rem,4vw,2.6rem);margin-bottom:12px}
+.sec-head p{color:var(--muted);font-size:1.05rem}
+
+.services{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+@media(max-width:680px){.services{grid-template-columns:1fr}}
+.service{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:30px;box-shadow:var(--shadow)}
+.service .icon{width:52px;height:52px;border-radius:16px;background:var(--surface2);display:grid;place-items:center;margin-bottom:18px;color:var(--deep2)}
+@media (prefers-color-scheme: dark){.service .icon{color:var(--accent)}}
+.service h3{font-size:1.42rem;margin-bottom:9px}
+.service p{color:var(--muted)}
+.tag{display:inline-block;margin-top:16px;font-size:.78rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+
+.tailored{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.tailored-in{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+@media(max-width:820px){.tailored-in{grid-template-columns:1fr}}
+.tailored h2{font-size:clamp(1.9rem,4vw,2.6rem);margin-bottom:14px}
+.tailored p{color:var(--muted);margin-bottom:14px;font-size:1.05rem}
+.checklist{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.checklist li{display:flex;gap:13px;align-items:flex-start;background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:17px 19px}
+.checklist svg{flex:0 0 22px;margin-top:3px;color:var(--deep2)}
+@media (prefers-color-scheme: dark){.checklist svg{color:var(--accent)}}
+.checklist strong{display:block}
+.checklist span{color:var(--muted);font-size:.96rem}
+.attrib{font-size:.86rem;color:var(--muted);margin-top:16px}
+
+/* Hours / visit */
+.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+@media(max-width:820px){.visit-grid{grid-template-columns:1fr}}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:30px;box-shadow:var(--shadow)}
+.panel h3{font-size:1.45rem;margin-bottom:18px}
+.hours{width:100%;border-collapse:collapse}
+.hours td{padding:11px 4px;border-bottom:1px solid var(--line)}
+.hours tr:last-child td{border-bottom:none}
+.hours td:last-child{text-align:right;font-weight:600;white-space:nowrap}
+.hours tr.today td{color:var(--deep2);font-weight:700}
+@media (prefers-color-scheme: dark){.hours tr.today td{color:var(--accent)}}
+.today-badge{display:inline-block;margin-left:8px;background:var(--surface2);border-radius:999px;padding:2px 10px;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;vertical-align:2px}
+.not-listed{color:var(--muted);font-weight:400!important}
+.note{margin-top:16px;color:var(--muted);font-size:.95rem}
+.address{font-size:1.12rem;line-height:1.55;margin-bottom:8px}
+.phone-big{font-family:"Marcellus",Georgia,serif;font-size:1.7rem;text-decoration:none;display:inline-block;padding:6px 0;min-height:44px}
+.panel .cta-row{margin-top:18px}
+.btn-deep{background:var(--deep2);color:#fff}
+.btn-deep:hover{background:var(--deep)}
+.btn-outline{border:1.5px solid var(--line);color:var(--ink)}
+.btn-outline:hover{background:var(--surface2)}
+
+/* Reviews honest state */
+.reviews{background:var(--deep);color:#eef4ee;border-radius:28px;padding:44px;text-align:center}
+.reviews h2{font-size:clamp(1.8rem,4vw,2.4rem);margin-bottom:12px}
+.reviews p{color:#c6dac9;max-width:36rem;margin:0 auto 24px}
+@media(max-width:640px){.reviews{padding:32px 22px}}
+
+/* Owner / proposal */
+.owner{border:1.5px dashed var(--gold);border-radius:22px;padding:28px 30px;background:var(--surface)}
+.owner h3{font-size:1.3rem;margin-bottom:10px}
+.owner p{color:var(--muted);margin-bottom:8px}
+.owner p:last-child{margin-bottom:0}
+
+footer{border-top:1px solid var(--line);padding:38px 0 110px;color:var(--muted);font-size:.94rem}
+.foot-in{display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between;align-items:flex-start}
+footer a{padding:6px 0;display:inline-block;min-height:36px}
+.foot-brand{font-family:"Marcellus",Georgia,serif;color:var(--ink);font-size:1.15rem}
+
+/* Sticky mobile bar */
+.sticky-bar{display:none}
+@media(max-width:820px){
+  .sticky-bar{display:flex;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:50;
+    padding:10px 14px calc(10px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+    background:color-mix(in srgb,var(--surface) 92%,transparent);backdrop-filter:blur(12px);border-top:1px solid var(--line)}
+  .sticky-bar a{flex:1;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:54px;border-radius:16px;text-decoration:none;font-weight:700;font-size:1.02rem}
+  .sticky-call{background:var(--deep2);color:#fff}
+  .sticky-book{background:#e9dcc0;color:#2a2113;border:1px solid var(--gold)}
+  footer{padding-bottom:130px}
+}
+</style>
+</head>
+<body>
+
+<div class="demo-bar">Demo draft — not the official website <span>· A homepage mock-up for the owner to review</span></div>
+
+<header>
+  <div class="wrap header-in">
+    <a class="brand" href="#top" aria-label="Healing Hands Massage Therapy — back to top">
+      <span class="mark" aria-hidden="true">
+        <svg width="26" height="26" viewBox="0 0 48 48" fill="none" aria-hidden="true"><circle cx="24" cy="17" r="7" stroke="#cfe3d2" stroke-width="2.5"/><path d="M6 32c6-5 12-5 18 0s12 5 18 0" stroke="#cfe3d2" stroke-width="2.5" stroke-linecap="round"/><path d="M6 40c6-5 12-5 18 0s12 5 18 0" stroke="#8fbc9f" stroke-width="2.5" stroke-linecap="round"/></svg>
+      </span>
+      <span>
+        <span class="brand-name">Healing Hands</span><br>
+        <span class="brand-sub">Massage Therapy · Edgewood</span>
+      </span>
+    </a>
+    <nav aria-label="Page sections">
+      <a href="#services">Services</a>
+      <a href="#visit">Hours &amp; Visit</a>
+      <a href="https://www.vagaro.com/kristinshealinghands" target="_blank" rel="noopener">Book on Vagaro</a>
+      <a class="nav-call" href="tel:+12539486594">Call (253) 948-6594</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <!-- Hero -->
+  <div class="hero">
+    <div class="wrap hero-in">
+      <div>
+        <p class="eyebrow">Massage Therapy · Edgewood, Washington</p>
+        <h1>Healing Hands<br><em>Massage Therapy</em></h1>
+        <p class="hero-lede">Swedish and deep tissue massage, tailored to your individual needs — with aromatherapy and cupping enhancements available. Sessions are by appointment.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://www.vagaro.com/kristinshealinghands" target="_blank" rel="noopener">Book on Vagaro</a>
+          <a class="btn btn-ghost" href="tel:+12539486594">Call (253) 948-6594</a>
+        </div>
+        <div class="hero-meta">
+          <span class="chip">2121 Meridian Ave E #9, Edgewood</span>
+          <span class="chip">By appointment</span>
+          <span class="chip">Licensed massage therapist*</span>
+        </div>
+      </div>
+      <div class="hero-art">
+        <div class="hero-card">
+          <div class="big-mark" aria-hidden="true">
+            <svg width="76" height="76" viewBox="0 0 48 48" fill="none" aria-hidden="true"><circle cx="24" cy="17" r="7" stroke="#cfe3d2" stroke-width="2"/><path d="M6 32c6-5 12-5 18 0s12 5 18 0" stroke="#cfe3d2" stroke-width="2" stroke-linecap="round"/><path d="M6 40c6-5 12-5 18 0s12 5 18 0" stroke="#8fbc9f" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h2>Healing Hands</h2>
+          <p>Massage Therapy</p>
+          <p class="proposal-note">Proposal mark &amp; colors — a calm placeholder design, to be swapped for the practice&rsquo;s real sign or logo.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Services -->
+  <section id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Services</p>
+        <h2>Massage, tailored to you</h2>
+        <p>Every session is shaped around what your body needs that day. Choose a style below, then book on Vagaro or call to talk it through.</p>
+      </div>
+      <div class="services">
+        <article class="service">
+          <div class="icon" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 15c3-2.5 6-2.5 9 0s6 2.5 9 0"/><path d="M3 19c3-2.5 6-2.5 9 0s6 2.5 9 0"/><circle cx="12" cy="7" r="3.2"/></svg></div>
+          <h3>Swedish Massage</h3>
+          <p>Classic, flowing work aimed at relaxation and easing everyday tension — a gentle way to unwind and reset.</p>
+          <span class="tag">Relax &amp; unwind</span>
+        </article>
+        <article class="service">
+          <div class="icon" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 3v18"/><path d="M6 7c2 2 4 3 6 3s4-1 6-3"/><path d="M6 13c2 2 4 3 6 3s4-1 6-3"/></svg></div>
+          <h3>Deep Tissue Massage</h3>
+          <p>Focused, firmer pressure for stubborn knots and deeper layers of muscle — for when light work isn&rsquo;t enough.</p>
+          <span class="tag">Focused pressure</span>
+        </article>
+        <article class="service">
+          <div class="icon" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 21c-4-3.5-6-7-6-10.5C6 6.5 8.5 4 12 3c3.5 1 6 3.5 6 7.5C18 14 16 17.5 12 21Z"/><path d="M12 21V9"/></svg></div>
+          <h3>Aromatherapy Enhancement</h3>
+          <p>Add aromatherapy to your session for a calmer, more sensory experience from start to finish.</p>
+          <span class="tag">Enhancement</span>
+        </article>
+        <article class="service">
+          <div class="icon" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M5 10a7 7 0 0 1 14 0Z"/><path d="M5 10h14"/><path d="M8 15c1.5 1.2 6.5 1.2 8 0"/></svg></div>
+          <h3>Cupping Enhancement</h3>
+          <p>Add cupping to your massage — ask when you book whether it&rsquo;s a good fit for what you&rsquo;re working on.</p>
+          <span class="tag">Enhancement</span>
+        </article>
+      </div>
+      <p class="attrib">Service list as described on the practice&rsquo;s Vagaro page. Session lengths and prices are shown on Vagaro when you book — nothing is guessed here.</p>
+    </div>
+  </section>
+
+  <!-- Tailored -->
+  <section class="tailored">
+    <div class="wrap tailored-in">
+      <div>
+        <p class="eyebrow" style="color:var(--gold)">How it works</p>
+        <h2>Booked around your needs</h2>
+        <p>Healing Hands is an appointment-based practice in Edgewood. Book a time that works for you on Vagaro, or call <a href="tel:+12539486594">(253) 948-6594</a> to ask questions first.</p>
+        <p>*The practice describes itself on Vagaro as a licensed massage therapist offering sessions tailored to individual needs.</p>
+        <div class="cta-row" style="margin-top:22px">
+          <a class="btn btn-deep" href="https://www.vagaro.com/kristinshealinghands" target="_blank" rel="noopener">See availability on Vagaro</a>
+        </div>
+      </div>
+      <ul class="checklist">
+        <li>
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+          <div><strong>Tailored sessions</strong><span>Swedish or deep tissue, shaped to your individual needs.</span></div>
+        </li>
+        <li>
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+          <div><strong>Enhancements available</strong><span>Add aromatherapy or cupping to your massage.</span></div>
+        </li>
+        <li>
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+          <div><strong>Easy online booking</strong><span>Real availability and booking through the practice&rsquo;s Vagaro page.</span></div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Hours & visit -->
+  <section id="visit">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Hours &amp; Visit</p>
+        <h2>Find us in Edgewood</h2>
+        <p>Listed hours are below. For current availability, book on Vagaro or call to confirm — appointment times can change.</p>
+      </div>
+      <div class="visit-grid">
+        <div class="panel">
+          <h3>Listed hours</h3>
+          <table class="hours" aria-label="Listed hours">
+            <tbody>
+              <tr data-day="2"><td>Tuesday</td><td>12:30 PM – 6:30 PM</td></tr>
+              <tr data-day="4"><td>Thursday</td><td>12:30 PM – 5:30 PM</td></tr>
+              <tr data-day="5"><td>Friday</td><td>1:00 PM – 7:30 PM</td></tr>
+              <tr><td>Other days</td><td class="not-listed">Not listed</td></tr>
+            </tbody>
+          </table>
+          <p class="note" id="today-note">Call <a href="tel:+12539486594">(253) 948-6594</a> to confirm, or check Vagaro for current availability.</p>
+        </div>
+        <div class="panel">
+          <h3>Visit</h3>
+          <p class="address">Healing Hands Massage Therapy<br>2121 Meridian Ave E #9<br>Edgewood, WA 98371</p>
+          <a class="phone-big" href="tel:+12539486594">(253) 948-6594</a>
+          <div class="cta-row">
+            <a class="btn btn-deep" href="https://www.vagaro.com/kristinshealinghands" target="_blank" rel="noopener">Book on Vagaro</a>
+            <a class="btn btn-outline" href="https://www.google.com/maps/search/?api=1&amp;query=Healing+Hands+Massage+Therapy+2121+Meridian+Ave+E+%239+Edgewood+WA+98371" target="_blank" rel="noopener">Get directions</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="reviews">
+        <h2>What clients say</h2>
+        <p>No verified reviews for this practice were found to quote here yet — and we won&rsquo;t invent any. Check the Vagaro page when you book, and owner: send us your favorite client reviews and we&rsquo;ll feature them here.</p>
+        <a class="btn btn-primary" href="https://www.vagaro.com/kristinshealinghands" target="_blank" rel="noopener">Visit the Vagaro page</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Owner note -->
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="owner">
+        <h3>For the owner — about this demo</h3>
+        <p>This is a <strong>demo draft, not your official website</strong>. It was built from your public listing and Vagaro description: your address, phone, listed hours, and services — nothing invented, no prices or reviews made up.</p>
+        <p>The mark and colors above are a <strong>proposal</strong>, since no verified logo or sign photo for your practice was found online. Send a photo of your real sign or logo and the design will match it. Same for reviews, session prices, or any hours changes — your real details replace the placeholders.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot-in">
+    <div>
+      <p class="foot-brand">Healing Hands Massage Therapy</p>
+      <p>2121 Meridian Ave E #9, Edgewood, WA 98371</p>
+      <p><a href="tel:+12539486594">(253) 948-6594</a> · <a href="https://www.vagaro.com/kristinshealinghands" target="_blank" rel="noopener">Book on Vagaro</a></p>
+    </div>
+    <p>Demo draft — not the official website.<br>Proposal mark &amp; colors pending the real sign/logo.</p>
+  </div>
+</footer>
+
+<div class="sticky-bar" aria-label="Quick actions">
+  <a class="sticky-call" href="tel:+12539486594">Call now</a>
+  <a class="sticky-book" href="https://www.vagaro.com/kristinshealinghands" target="_blank" rel="noopener">Book on Vagaro</a>
+</div>
+
+<script>
+(function(){
+  var today = new Date().getDay(); // 0 Sun ... 6 Sat, visitor's local day
+  var names = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+  var row = document.querySelector('.hours tr[data-day="' + today + '"]');
+  var note = document.getElementById('today-note');
+  if (row) {
+    row.classList.add('today');
+    var badge = document.createElement('span');
+    badge.className = 'today-badge';
+    badge.textContent = 'Today';
+    row.cells[0].appendChild(badge);
+    if (note) note.innerHTML = 'Today is ' + names[today] + ' — listed hours are shown above. Call <a href="tel:+12539486594">(253) 948-6594</a> to confirm, or check Vagaro for current availability.';
+  } else if (note) {
+    note.innerHTML = 'Today is ' + names[today] + ', which isn\u2019t in the listed hours. Call <a href="tel:+12539486594">(253) 948-6594</a> to confirm, or check Vagaro for current availability.';
+  }
+})();
+</script>
+</body>
+</html>
