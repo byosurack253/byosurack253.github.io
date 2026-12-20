@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>Royal K-9 Salon LLC — Demo Homepage Draft</title>
+<meta name="description" content="Demo homepage draft for Royal K-9 Salon LLC in Fife, WA. Not the official website. Call to confirm services and hours.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Royal K-9 Salon LLC",
+  "telephone": "+1-253-922-0668",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "5121 Pacific Highway E, Ste H",
+    "addressLocality": "Fife",
+    "addressRegion": "WA",
+    "postalCode": "98424",
+    "addressCountry": "US"
+  }
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Public+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f7f3ea; --surface:#fffdf7; --ink:#1d2438; --muted:#5c6478;
+  --navy:#16213f; --navy2:#0f1730; --gold:#c69a3a; --gold-soft:#f0dfb4;
+  --line:#ddd3bd; --accent:#8a6420; --call:#16213f;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#101524;--surface:#18203a;--ink:#f2ecdc;--muted:#b9bfae;--line:#33406b;--accent:#e3bc62;--call:#c69a3a;}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Public Sans",system-ui,sans-serif;line-height:1.55;padding-bottom:calc(84px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.demo-bar{background:#7a1f1f;color:#fff;text-align:center;font-weight:700;font-size:.92rem;padding:10px 16px}
+.demo-bar span{font-weight:400;opacity:.92}
+.hero{background:radial-gradient(900px 480px at 85% -10%,#2b3d72 0,transparent 60%),linear-gradient(160deg,var(--navy),var(--navy2));color:#f7f1de;padding:52px 0 58px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:auto -60px -120px auto;width:340px;height:340px;border:2px solid rgba(198,154,58,.35);border-radius:50%}
+.hero-grid{display:grid;gap:30px;position:relative;z-index:1}
+@media(min-width:820px){.hero-grid{grid-template-columns:1.35fr .85fr;align-items:center}}
+.mark{display:flex;align-items:center;gap:14px;margin-bottom:22px}
+.mark-badge{width:64px;height:64px;border:2px solid var(--gold);border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.05);flex:none}
+.mark small{display:block;color:var(--gold-soft);letter-spacing:.14em;text-transform:uppercase;font-size:.68rem;font-weight:800}
+.mark strong{font-family:"Libre Baskerville",serif;font-size:1.05rem}
+h1{font-family:"Libre Baskerville",serif;font-size:clamp(2.4rem,7vw,4.4rem);line-height:1.05;margin:0 0 14px}
+h1 em{color:var(--gold);font-style:normal}
+.lede{font-size:1.13rem;max-width:34rem;color:#e8e0c9;margin:0 0 24px}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:52px;padding:13px 22px;border-radius:999px;font-weight:800;text-decoration:none;border:2px solid var(--gold)}
+.btn-call{background:var(--gold);color:#191204}
+.btn-ghost{color:#f7f1de;background:transparent}
+.proposal-note{margin-top:20px;font-size:.9rem;color:#cfd6ea;max-width:34rem}
+.proposal-note b{color:var(--gold-soft)}
+.visit-card{background:rgba(255,253,247,.97);color:#1d2438;border-radius:20px;padding:24px;box-shadow:0 24px 50px rgba(0,0,0,.35)}
+.visit-card h2{font-family:"Libre Baskerville",serif;margin:0 0 14px;font-size:1.35rem}
+.visit-card dl{margin:0;display:grid;gap:14px}
+.visit-card dt{font-size:.72rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:#8a6420}
+.visit-card dd{margin:2px 0 0;font-weight:600}
+.visit-card dd a{font-size:1.25rem;font-weight:800;text-decoration:none}
+section{padding:52px 0 8px}
+h2.sec{font-family:"Libre Baskerville",serif;font-size:clamp(1.7rem,4.5vw,2.4rem);margin:0 0 10px}
+.sec-intro{color:var(--muted);max-width:42rem;margin:0 0 26px}
+.cards{display:grid;gap:16px}
+@media(min-width:760px){.cards{grid-template-columns:repeat(3,1fr)}.cards.two{grid-template-columns:1fr 1fr}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:24px}
+.card .tag{display:inline-block;font-size:.7rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;padding:4px 10px;border-radius:999px;margin-bottom:12px}
+.tag-known{background:#e3ecd9;color:#33511f}
+.tag-unknown{background:#f6e3c2;color:#7a5410}
+@media(prefers-color-scheme:dark){.tag-known{background:#2c4423;color:#cfe6bd}.tag-unknown{background:#54401a;color:#f0d9a3}}
+.card h3{margin:0 0 8px;font-size:1.12rem}
+.card p{margin:0;color:var(--muted)}
+.checklist{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+@media(min-width:760px){.checklist{grid-template-columns:1fr 1fr}}
+.checklist li{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 18px 16px 52px;position:relative;font-weight:600}
+.checklist li::before{content:"?";position:absolute;left:16px;top:13px;width:24px;height:24px;border-radius:50%;background:var(--gold);color:#191204;font-weight:800;display:grid;place-items:center}
+.checklist li span{display:block;font-weight:400;color:var(--muted);font-size:.93rem;margin-top:2px}
+.reviews{background:var(--navy);color:#f2ecdc;border-radius:22px;padding:34px 26px;margin-top:8px}
+.reviews h2{font-family:"Libre Baskerville",serif;margin:0 0 10px;font-size:1.7rem}
+.reviews p{color:#d8d2bd;max-width:44rem;margin:0}
+.owner{border:2px dashed var(--gold);border-radius:18px;padding:26px;background:var(--surface)}
+.owner h2{font-family:"Libre Baskerville",serif;margin:0 0 10px}
+.owner p{color:var(--muted);margin:0 0 10px}
+.owner p:last-child{margin-bottom:0}
+footer{margin-top:56px;border-top:1px solid var(--line);padding:28px 0 10px;color:var(--muted);font-size:.92rem}
+footer strong{color:var(--ink)}
+.sticky-bar{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--surface);border-top:1px solid var(--line);padding:10px 14px calc(10px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));display:grid;grid-template-columns:1.4fr 1fr;gap:10px}
+.sticky-bar a{min-height:52px;border-radius:14px;display:flex;align-items:center;justify-content:center;gap:8px;font-weight:800;text-decoration:none}
+.sticky-call{background:var(--call);color:#fff}
+@media(prefers-color-scheme:dark){.sticky-call{color:#191204}}
+.sticky-dir{border:2px solid var(--gold);color:var(--ink)}
+@media(min-width:900px){.sticky-bar{left:auto;right:22px;bottom:22px;width:380px;border:1px solid var(--line);border-radius:18px;box-shadow:0 18px 40px rgba(0,0,0,.25);padding-bottom:10px}body{padding-bottom:110px}}
+</style>
+</head>
+<body>
+<div class="demo-bar">DEMO DRAFT — not the official website <span>· Built as a design proposal for the owner to review. Details marked “confirm” still need the owner’s word.</span></div>
+
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="mark">
+        <div class="mark-badge" aria-hidden="true">
+          <svg width="38" height="38" viewBox="0 0 48 48" fill="none"><path d="M8 18l7 6 9-11 9 11 7-6-3 16H11L8 18z" fill="#c69a3a"/><ellipse cx="24" cy="40" rx="7" ry="5" fill="#f0dfb4"/><circle cx="13" cy="36" r="3" fill="#f0dfb4"/><circle cx="19" cy="33" r="3" fill="#f0dfb4"/><circle cx="29" cy="33" r="3" fill="#f0dfb4"/><circle cx="35" cy="36" r="3" fill="#f0dfb4"/></svg>
+        </div>
+        <div><small>Proposed mark — not their logo</small><strong>Royal K-9 Salon LLC · Fife, WA</strong></div>
+      </div>
+      <h1>Royal treatment,<br><em>right here in Fife.</em></h1>
+      <p class="lede">This draft shows how Royal K-9 Salon LLC could look online. Public listings disagree on what the shop offers — so before you head over, call to confirm services and hours.</p>
+      <div class="actions">
+        <a class="btn btn-call" href="tel:+12539220668">☎ Call (253) 922-0668</a>
+        <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Royal+K-9+Salon+LLC+5121+Pacific+Highway+E+Ste+H+Fife+WA+98424" target="_blank" rel="noopener">Get directions</a>
+      </div>
+      <p class="proposal-note"><b>Branding proposal:</b> no verified logo, sign photo, or social page was found for this business, so the crown-and-paw mark and navy/gold colors are a proposal — ready to swap for the shop’s real sign and colors.</p>
+    </div>
+    <aside class="visit-card" aria-label="Visit information">
+      <h2>Find the shop</h2>
+      <dl>
+        <div><dt>Address</dt><dd>5121 Pacific Highway E, Ste H<br>Fife, WA 98424</dd></div>
+        <div><dt>Phone</dt><dd><a href="tel:+12539220668">(253) 922-0668</a></dd></div>
+        <div><dt>Hours</dt><dd>Not verified — call to confirm</dd></div>
+        <div><dt>Services &amp; prices</dt><dd>Not verified — call to confirm</dd></div>
+      </dl>
+    </aside>
+  </div>
+</header>
+
+<main class="wrap">
+  <section aria-labelledby="known">
+    <h2 class="sec" id="known">What we could verify — and what we couldn’t</h2>
+    <p class="sec-intro">This business has a very thin public footprint. Rather than fill the gaps with guesses, this draft labels them plainly so the owner can correct the record in one pass.</p>
+    <div class="cards">
+      <article class="card">
+        <span class="tag tag-known">On record</span>
+        <h3>Name, address &amp; phone</h3>
+        <p>Royal K-9 Salon LLC, 5121 Pacific Highway E Ste H, Fife, WA 98424 — (253) 922-0668.</p>
+      </article>
+      <article class="card">
+        <span class="tag tag-unknown">Listings disagree</span>
+        <h3>Grooming or pet supplies?</h3>
+        <p>Public categories conflict — some point to pet grooming, others to pet supplies. This page won’t pick one. Call the shop to confirm what they offer.</p>
+      </article>
+      <article class="card">
+        <span class="tag tag-unknown">Not verified</span>
+        <h3>Hours, services &amp; prices</h3>
+        <p>No hours, service list, or prices could be verified from a reliable public source, so none are shown here. Nothing on this page is invented to fill space.</p>
+      </article>
+    </div>
+  </section>
+
+  <section aria-labelledby="before">
+    <h2 class="sec" id="before">Before you go, one quick call</h2>
+    <p class="sec-intro">Four things worth confirming at <a href="tel:+12539220668"><strong>(253) 922-0668</strong></a> — each one is a blank this finished site would fill in for good.</p>
+    <ul class="checklist">
+      <li>Are you open today, and until when?<span>Hours aren’t verified anywhere public yet.</span></li>
+      <li>What services do you offer?<span>Grooming, supplies, or both — listings conflict.</span></li>
+      <li>Do I need an appointment?<span>Walk-in policy isn’t published.</span></li>
+      <li>What should I expect to pay?<span>No prices are listed publicly.</span></li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="reviews">
+    <div class="reviews">
+      <h2 id="reviews">Reviews</h2>
+      <p>No public reviews were found for Royal K-9 Salon LLC in Fife, so this draft shows no star rating and no customer quotes. A finished site would link the shop’s real review profiles here — and help happy customers find them.</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="owner">
+    <div class="owner">
+      <h2 id="owner">Note for the owner</h2>
+      <p>This is a demo draft, not your official website, and it isn’t published anywhere as yours. The mark and colors are a proposal because no verified logo or sign photo could be found online — send a photo of your sign and the design will match it exactly.</p>
+      <p><strong>First, please confirm the shop is still operating</strong> at 5121 Pacific Highway E Ste H, and share your real hours, services, and prices. With those, every “call to confirm” on this page becomes a straight answer your customers can find before they call.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <strong>Royal K-9 Salon LLC</strong> · 5121 Pacific Highway E, Ste H, Fife, WA 98424 · <a href="tel:+12539220668">(253) 922-0668</a><br>
+    Demo draft for owner review — not the official website. Call to confirm services and hours.
+  </div>
+</footer>
+
+<nav class="sticky-bar" aria-label="Call or get directions">
+  <a class="sticky-call" href="tel:+12539220668">☎ Call the shop</a>
+  <a class="sticky-dir" href="https://www.google.com/maps/search/?api=1&amp;query=Royal+K-9+Salon+LLC+5121+Pacific+Highway+E+Ste+H+Fife+WA+98424" target="_blank" rel="noopener">Directions</a>
+</nav>
+</body>
+</html>
