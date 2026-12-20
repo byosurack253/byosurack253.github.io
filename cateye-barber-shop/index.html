@@ -1,0 +1,501 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="dark" />
+<link rel="icon" href="data:," />
+<title>Cateye Barber Shop — Milton, WA (Demo Draft)</title>
+<meta name="description" content="Demo draft homepage for Cateye Barber Shop, 1504 11th Ave, Milton, WA. Appointment-based haircuts, beard trims, and color. Call (253) 431-7241 to book." />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BarberShop",
+  "name": "Cateye Barber Shop",
+  "description": "Appointment-based barber shop in Milton, WA offering haircuts, beard trims, color and dyeing, and curly-hair cuts.",
+  "telephone": "+1-253-431-7241",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "1504 11th Ave",
+    "addressLocality": "Milton",
+    "addressRegion": "WA",
+    "postalCode": "98354",
+    "addressCountry": "US"
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+      "opens": "09:00",
+      "closes": "18:00"
+    }
+  ],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.6",
+    "reviewCount": "44"
+  },
+  "sameAs": [
+    "https://reviews.birdeye.com/cateye-barber-shop-170221507324147"
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Archivo:ital,wght@0,400;0,500;0,600;1,400&family=Playfair+Display:ital,wght@1,500;1,600&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --ink:#141210;
+    --ink-2:#1c1915;
+    --ink-3:#26221c;
+    --cream:#f3ead9;
+    --cream-dim:#cfc3ab;
+    --gold:#d9a441;
+    --gold-bright:#f0bc55;
+    --gold-deep:#9a6f24;
+    --line:#3a342a;
+    --red:#a83a32;
+    --blue:#33506e;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--ink);
+    color:var(--cream);
+    font-family:"Archivo",system-ui,-apple-system,sans-serif;
+    font-size:17px;
+    line-height:1.55;
+    padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+  }
+  a{color:var(--gold-bright)}
+  h1,h2,h3{font-family:"Oswald",sans-serif;text-transform:uppercase;letter-spacing:.04em;margin:0}
+  .wrap{max-width:1060px;margin:0 auto;padding:0 20px}
+
+  /* ---------- demo banner ---------- */
+  .demo-banner{
+    background:var(--gold);
+    color:#1c1503;
+    text-align:center;
+    font-weight:600;
+    font-size:14px;
+    letter-spacing:.06em;
+    text-transform:uppercase;
+    padding:9px 16px;
+  }
+
+  /* ---------- barber pole stripe ---------- */
+  .pole{
+    height:10px;
+    background:repeating-linear-gradient(
+      -45deg,
+      var(--red) 0 14px,
+      var(--cream) 14px 28px,
+      var(--blue) 28px 42px,
+      var(--cream) 42px 56px
+    );
+    opacity:.85;
+  }
+
+  /* ---------- hero ---------- */
+  .hero{
+    position:relative;
+    text-align:center;
+    padding:56px 20px 64px;
+    background:
+      radial-gradient(ellipse 70% 55% at 50% 0%, rgba(217,164,65,.16), transparent 70%),
+      linear-gradient(180deg,var(--ink-2),var(--ink));
+    border-bottom:1px solid var(--line);
+    overflow:hidden;
+  }
+  .hero::before,.hero::after{
+    content:"";
+    position:absolute;top:0;bottom:0;width:1px;background:var(--line);
+  }
+  .hero::before{left:max(16px,calc(50% - 520px))}
+  .hero::after{right:max(16px,calc(50% - 520px))}
+  .mark{width:150px;height:auto;margin:0 auto 6px;display:block}
+  .proposal-tag{
+    display:inline-block;
+    font-size:12px;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--cream-dim);
+    border:1px dashed var(--gold-deep);
+    border-radius:999px;
+    padding:4px 12px;
+    margin-bottom:22px;
+  }
+  .hero .town{
+    font-family:"Oswald",sans-serif;
+    letter-spacing:.42em;text-transform:uppercase;
+    font-size:13px;color:var(--gold);
+    margin:0 0 10px;padding-left:.42em;
+  }
+  .hero h1{
+    font-size:clamp(44px,9vw,84px);
+    font-weight:700;line-height:1.02;
+    color:var(--cream);
+  }
+  .hero h1 .gold{color:var(--gold)}
+  .hero .sub{
+    font-family:"Playfair Display",serif;font-style:italic;
+    font-size:clamp(18px,3.4vw,23px);
+    color:var(--cream-dim);
+    margin:16px auto 0;max-width:560px;
+  }
+  .rating{
+    margin:26px auto 0;
+    display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;justify-content:center;
+    font-size:15px;color:var(--cream-dim);
+  }
+  .stars{color:var(--gold);font-size:19px;letter-spacing:2px}
+  .rating strong{color:var(--cream)}
+  .rating a{color:var(--cream-dim);text-underline-offset:3px}
+  .cta-row{
+    margin-top:32px;
+    display:flex;flex-wrap:wrap;gap:14px;justify-content:center;
+  }
+  .btn{
+    display:inline-flex;align-items:center;gap:10px;
+    min-height:54px;padding:14px 30px;
+    border-radius:4px;
+    font-family:"Oswald",sans-serif;font-size:17px;font-weight:600;
+    letter-spacing:.08em;text-transform:uppercase;text-decoration:none;
+    transition:background .15s ease,border-color .15s ease,color .15s ease;
+  }
+  .btn-call{background:var(--gold);color:#1c1503;border:2px solid var(--gold)}
+  .btn-call:hover,.btn-call:focus-visible{background:var(--gold-bright);border-color:var(--gold-bright)}
+  .btn-ghost{background:transparent;color:var(--cream);border:2px solid var(--line)}
+  .btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--gold);color:var(--gold-bright)}
+  .appt-note{margin-top:20px;font-size:15px;color:var(--cream-dim)}
+  .appt-note strong{color:var(--cream)}
+
+  /* ---------- sections ---------- */
+  section{padding:64px 0}
+  .sec-head{text-align:center;margin-bottom:40px}
+  .sec-head .rule{
+    width:64px;height:3px;background:var(--gold);margin:0 auto 18px;
+  }
+  .sec-head h2{font-size:clamp(28px,5vw,40px);font-weight:600}
+  .sec-head p{color:var(--cream-dim);max-width:600px;margin:12px auto 0}
+
+  /* services */
+  .services{
+    display:grid;gap:18px;
+    grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+  }
+  .service{
+    background:var(--ink-2);
+    border:1px solid var(--line);
+    border-top:3px solid var(--gold-deep);
+    border-radius:6px;
+    padding:28px 24px;
+  }
+  .service .icon{width:40px;height:40px;color:var(--gold);margin-bottom:16px}
+  .service h3{font-size:20px;font-weight:600;margin-bottom:8px}
+  .service p{margin:0;color:var(--cream-dim);font-size:15.5px}
+  .services-note{text-align:center;color:var(--cream-dim);margin-top:26px;font-size:15px}
+
+  /* booking */
+  .booking{background:var(--ink-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .steps{
+    display:grid;gap:18px;
+    grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+    counter-reset:step;
+  }
+  .step{padding:8px 4px}
+  .step .num{
+    font-family:"Oswald",sans-serif;font-size:15px;font-weight:600;
+    color:#1c1503;background:var(--gold);
+    width:36px;height:36px;border-radius:50%;
+    display:flex;align-items:center;justify-content:center;
+    margin-bottom:14px;
+  }
+  .step h3{font-size:19px;font-weight:600;margin-bottom:6px}
+  .step p{margin:0;color:var(--cream-dim);font-size:15.5px}
+
+  /* reviews */
+  .reviews{
+    display:grid;gap:18px;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  }
+  .review{
+    background:var(--ink-2);
+    border:1px solid var(--line);
+    border-radius:6px;
+    padding:28px 26px;
+    display:flex;flex-direction:column;gap:14px;
+  }
+  .review .stars{font-size:16px}
+  .review blockquote{
+    margin:0;
+    font-family:"Playfair Display",serif;font-style:italic;
+    font-size:19px;line-height:1.5;color:var(--cream);
+  }
+  .review figcaption{margin-top:auto;font-size:14px;color:var(--cream-dim)}
+  .reviews-foot{text-align:center;margin-top:30px;color:var(--cream-dim);font-size:15px}
+
+  /* hours & location */
+  .visit{background:var(--ink-2);border-top:1px solid var(--line)}
+  .visit-grid{
+    display:grid;gap:36px;
+    grid-template-columns:1fr 1fr;
+  }
+  @media (max-width:720px){.visit-grid{grid-template-columns:1fr}}
+  .visit h3{font-size:22px;font-weight:600;margin-bottom:16px}
+  .hours{width:100%;border-collapse:collapse;font-size:16px}
+  .hours td{padding:9px 4px;border-bottom:1px solid var(--line);color:var(--cream-dim)}
+  .hours td:last-child{text-align:right;color:var(--cream);font-variant-numeric:tabular-nums}
+  .hours tr.today td{color:var(--gold-bright);font-weight:600}
+  .hours tr.today td:first-child::after{
+    content:" · today";font-size:13px;text-transform:uppercase;letter-spacing:.08em;
+  }
+  .call-confirm{margin-top:14px;font-size:14.5px;color:var(--cream-dim)}
+  .address{font-size:19px;line-height:1.5;margin:0 0 6px}
+  .address strong{font-family:"Oswald",sans-serif;letter-spacing:.03em;text-transform:uppercase;font-size:20px}
+  .visit .links{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+  .visit .btn{min-height:48px;padding:11px 22px;font-size:15px}
+
+  /* footer */
+  footer{
+    border-top:1px solid var(--line);
+    padding:40px 0 48px;
+    text-align:center;color:var(--cream-dim);font-size:14.5px;
+  }
+  footer .fname{
+    font-family:"Oswald",sans-serif;text-transform:uppercase;letter-spacing:.14em;
+    color:var(--cream);font-size:17px;margin-bottom:10px;
+  }
+  footer p{margin:6px auto;max-width:640px}
+  footer a{color:var(--cream-dim);text-underline-offset:3px}
+
+  /* sticky call bar (mobile) */
+  .call-bar{
+    display:none;
+  }
+  @media (max-width:720px){
+    body{padding-bottom:calc(72px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+    .call-bar{
+      display:flex;gap:10px;
+      position:fixed;left:0;right:0;bottom:0;z-index:50;
+      background:rgba(20,18,16,.96);
+      border-top:1px solid var(--line);
+      padding:10px 14px calc(10px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+    }
+    .call-bar a{
+      flex:1;display:flex;align-items:center;justify-content:center;gap:8px;
+      min-height:52px;border-radius:4px;text-decoration:none;
+      font-family:"Oswald",sans-serif;font-weight:600;letter-spacing:.06em;text-transform:uppercase;
+    }
+    .call-bar .cb-call{background:var(--gold);color:#1c1503;font-size:17px;flex:1.6}
+    .call-bar .cb-dir{border:2px solid var(--line);color:var(--cream);font-size:15px}
+    section{padding:48px 0}
+    .hero{padding:44px 20px 52px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .btn{transition:none}
+  }
+</style>
+</head>
+<body>
+
+<div class="demo-banner">Demo draft — not the official website</div>
+<div class="pole" aria-hidden="true"></div>
+
+<header class="hero">
+  <!-- Proposal mark: cat-eye motif drawn for this demo. Not the shop's logo. -->
+  <svg class="mark" viewBox="0 0 200 110" role="img" aria-label="Proposed cat-eye mark for Cateye Barber Shop">
+    <defs>
+      <linearGradient id="eyeGold" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#f0bc55"/>
+        <stop offset=".5" stop-color="#d9a441"/>
+        <stop offset="1" stop-color="#9a6f24"/>
+      </linearGradient>
+    </defs>
+    <path d="M6 55 Q100 -28 194 55 Q100 138 6 55 Z" fill="none" stroke="url(#eyeGold)" stroke-width="5"/>
+    <ellipse cx="100" cy="55" rx="34" ry="34" fill="url(#eyeGold)"/>
+    <ellipse cx="100" cy="55" rx="7" ry="30" fill="#141210"/>
+    <path d="M30 22 Q100 -6 170 22" fill="none" stroke="#f3ead9" stroke-width="2.5" opacity=".55"/>
+  </svg>
+  <span class="proposal-tag">Proposed mark &amp; colors — to swap for the shop's real sign</span>
+  <p class="town">Milton, Washington</p>
+  <h1>Cateye<br /><span class="gold">Barber Shop</span></h1>
+  <p class="sub">Cuts, beard trims &amp; color — by appointment, done right.</p>
+
+  <div class="rating">
+    <span class="stars" aria-hidden="true">★★★★★</span>
+    <span><strong>4.6</strong> from <strong>44 reviews</strong></span>
+    <a href="https://reviews.birdeye.com/cateye-barber-shop-170221507324147" target="_blank" rel="noopener">Read them on Birdeye</a>
+  </div>
+
+  <div class="cta-row">
+    <a class="btn btn-call" href="tel:+12534317241">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      Call (253) 431-7241
+    </a>
+    <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=Cateye+Barber+Shop%2C+1504+11th+Ave%2C+Milton%2C+WA+98354" target="_blank" rel="noopener">Get Directions</a>
+  </div>
+  <p class="appt-note"><strong>Appointment-based shop</strong> — call ahead to book your chair time.</p>
+</header>
+
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="rule" aria-hidden="true"></div>
+      <h2>Services</h2>
+      <p>What customers come in for, straight from their reviews. Call for current pricing.</p>
+    </div>
+    <div class="services">
+      <div class="service">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><line x1="20" y1="4" x2="8.12" y2="15.88"/><line x1="14.47" y1="14.48" x2="20" y2="20"/><line x1="8.12" y1="8.12" x2="12" y2="12"/></svg>
+        <h3>Haircuts</h3>
+        <p>Clean, careful cuts — the kind regulars trust for years and book ahead to keep.</p>
+      </div>
+      <div class="service">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3"/><path d="M5 8c0 6 3 10 7 13 4-3 7-7 7-13"/><path d="M8.5 8c.6 4 1.8 6.6 3.5 8.6C13.7 14.6 14.9 12 15.5 8"/></svg>
+        <h3>Beard Trims</h3>
+        <p>Beard shaping and trims to finish the cut and keep the lines sharp.</p>
+      </div>
+      <div class="service">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.7 17.7 8.4a8 8 0 1 1-11.4 0Z"/></svg>
+        <h3>Color &amp; Dyeing</h3>
+        <p>Color work customers call out by name — ombre, bangs, and wolf cuts among them.</p>
+      </div>
+      <div class="service">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4c4 0 4 4 8 4s4-4 8-4"/><path d="M4 10c4 0 4 4 8 4s4-4 8-4"/><path d="M4 16c4 0 4 4 8 4s4-4 8-4"/></svg>
+        <h3>Curly-Hair Cuts</h3>
+        <p>Cuts for curly hair, praised in reviews as a specialty here.</p>
+      </div>
+    </div>
+    <p class="services-note">Not sure what you need? Call <a href="tel:+12534317241">(253) 431-7241</a> and ask.</p>
+  </div>
+</section>
+
+<section class="booking" id="booking">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="rule" aria-hidden="true"></div>
+      <h2>How Booking Works</h2>
+      <p>Cateye runs by appointment — no walk-in guessing, no long waits in the chair queue.</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="num">1</div>
+        <h3>Call the shop</h3>
+        <p>Tap to call <a href="tel:+12534317241">(253) 431-7241</a> and grab a time that works for you.</p>
+      </div>
+      <div class="step">
+        <div class="num">2</div>
+        <h3>Book ahead</h3>
+        <p>Regulars book ahead — good slots go first, especially heading into the weekend.</p>
+      </div>
+      <div class="step">
+        <div class="num">3</div>
+        <h3>Rebook before you leave</h3>
+        <p>Set your next appointment at the current one and your spot stays yours.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="rule" aria-hidden="true"></div>
+      <h2>What Customers Say</h2>
+      <p><span class="stars" aria-hidden="true">★★★★★</span>&nbsp; 4.6 stars across 44 reviews on Birdeye.</p>
+    </div>
+    <div class="reviews">
+      <figure class="review">
+        <span class="stars" aria-hidden="true">★★★★★</span>
+        <blockquote>&ldquo;Been going to see Ria at the cat eye for 3 years now. She is the Absolute best and the only person I trust with my hair.&rdquo;</blockquote>
+        <figcaption>Customer review via Birdeye</figcaption>
+      </figure>
+      <figure class="review">
+        <span class="stars" aria-hidden="true">★★★★★</span>
+        <blockquote>&ldquo;Ria always does a great job with my hair.&rdquo;</blockquote>
+        <figcaption>Customer review via Birdeye</figcaption>
+      </figure>
+      <figure class="review">
+        <span class="stars" aria-hidden="true">★★★★★</span>
+        <blockquote>&ldquo;She had always done amazing cuts and dyeing&hellip; Plus she is amazing with curly hair.&rdquo;</blockquote>
+        <figcaption>Customer review, June 2026, via BestProsInTown</figcaption>
+      </figure>
+    </div>
+    <p class="reviews-foot">
+      <a href="https://reviews.birdeye.com/cateye-barber-shop-170221507324147" target="_blank" rel="noopener">Read all 44 reviews on Birdeye</a>
+    </p>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="rule" aria-hidden="true"></div>
+      <h2>Hours &amp; Location</h2>
+    </div>
+    <div class="visit-grid">
+      <div>
+        <h3>Shop Hours</h3>
+        <table class="hours" id="hoursTable">
+          <tbody>
+            <tr data-day="1"><td>Monday</td><td>9:00 AM – 6:00 PM</td></tr>
+            <tr data-day="2"><td>Tuesday</td><td>9:00 AM – 6:00 PM</td></tr>
+            <tr data-day="3"><td>Wednesday</td><td>9:00 AM – 6:00 PM</td></tr>
+            <tr data-day="4"><td>Thursday</td><td>9:00 AM – 6:00 PM</td></tr>
+            <tr data-day="5"><td>Friday</td><td>9:00 AM – 6:00 PM</td></tr>
+            <tr data-day="6"><td>Saturday</td><td>9:00 AM – 6:00 PM</td></tr>
+            <tr data-day="0"><td>Sunday</td><td>Closed</td></tr>
+          </tbody>
+        </table>
+        <p class="call-confirm">Listed hours shown — since the shop runs by appointment, please call <a href="tel:+12534317241">(253) 431-7241</a> to confirm before heading over.</p>
+      </div>
+      <div>
+        <h3>Find the Shop</h3>
+        <p class="address">
+          <strong>Cateye Barber Shop</strong><br />
+          1504 11th Ave<br />
+          Milton, WA 98354
+        </p>
+        <p class="call-confirm">Appointment-based — call to book, then come on in.</p>
+        <div class="links">
+          <a class="btn btn-call" href="tel:+12534317241">Call to Book</a>
+          <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=Cateye+Barber+Shop%2C+1504+11th+Ave%2C+Milton%2C+WA+98354" target="_blank" rel="noopener">Directions</a>
+          <a class="btn btn-ghost" href="https://www.instagram.com/explore/locations/140585529312272" target="_blank" rel="noopener">Instagram</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="pole" aria-hidden="true"></div>
+<footer>
+  <div class="wrap">
+    <p class="fname">Cateye Barber Shop</p>
+    <p>1504 11th Ave, Milton, WA 98354 · <a href="tel:+12534317241">(253) 431-7241</a></p>
+    <p>Demo draft — not the official website. The cat-eye mark and colors on this page are a design proposal, ready to swap for the shop's real sign and logo. Hours, services, and reviews shown are from public listings (Birdeye, BestProsInTown); call the shop to confirm.</p>
+  </div>
+</footer>
+
+<nav class="call-bar" aria-label="Quick actions">
+  <a class="cb-call" href="tel:+12534317241">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+    Call to Book
+  </a>
+  <a class="cb-dir" href="https://www.google.com/maps/dir/?api=1&amp;destination=Cateye+Barber+Shop%2C+1504+11th+Ave%2C+Milton%2C+WA+98354" target="_blank" rel="noopener">Directions</a>
+</nav>
+
+<script>
+  // Highlight today's row in the hours table.
+  (function () {
+    var today = new Date().getDay();
+    var rows = document.querySelectorAll('#hoursTable tr[data-day]');
+    for (var i = 0; i < rows.length; i++) {
+      if (parseInt(rows[i].getAttribute('data-day'), 10) === today) {
+        rows[i].className += ' today';
+      }
+    }
+  })();
+</script>
+</body>
+</html>
