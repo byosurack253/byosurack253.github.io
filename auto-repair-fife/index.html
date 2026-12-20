@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>Auto Repair Fife — Demo Draft</title>
+<meta name="description" content="Demo draft homepage for Auto Repair Fife, 415 54th Ave E, Fife, WA. Not the official website.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AutoRepair",
+  "name": "Auto Repair Fife",
+  "telephone": "+1-253-926-3063",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "415 54th Ave E",
+    "addressLocality": "Fife",
+    "addressRegion": "WA",
+    "postalCode": "98424",
+    "addressCountry": "US"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.1",
+    "reviewCount": "7"
+  }
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#171a1e; --paper:#f4f2ed; --card:#ffffff; --muted:#5b6068;
+    --line:#ddd8ce; --steel:#23272e; --steel-2:#2e333b;
+    --orange:#e85d1f; --orange-dark:#c44a12; --amber:#f5a623;
+    --hero-text:#f7f4ee; --hero-muted:#c9cdd4;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --ink:#ece9e2; --paper:#141619; --card:#1e2126; --muted:#a7adb8; --line:#33373f; }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; background:var(--paper); color:var(--ink);
+    font-family:"Barlow",system-ui,-apple-system,"Segoe UI",sans-serif;
+    font-size:17px; line-height:1.55;
+    padding-bottom:calc(76px + max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)));
+  }
+  @media (min-width:760px){ body{padding-bottom:0} }
+  a{color:inherit}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+
+  /* Demo banner */
+  .demo-banner{
+    background:var(--amber); color:#241a02; text-align:center;
+    font-weight:700; font-size:13.5px; letter-spacing:.04em; text-transform:uppercase;
+    padding:9px 16px; line-height:1.35;
+  }
+  .demo-banner span{font-weight:500;text-transform:none;letter-spacing:0}
+
+  /* Header / hero */
+  .hero{
+    background:
+      repeating-linear-gradient(-45deg, rgba(255,255,255,.025) 0 14px, transparent 14px 28px),
+      linear-gradient(160deg, var(--steel-2), var(--steel) 55%, #191c20);
+    color:var(--hero-text); position:relative; overflow:hidden;
+  }
+  .hero::after{
+    content:""; position:absolute; left:0; right:0; bottom:0; height:6px;
+    background:repeating-linear-gradient(-45deg, var(--orange) 0 18px, #141619 18px 36px);
+  }
+  .topbar{
+    display:flex; align-items:center; justify-content:space-between; gap:16px;
+    padding:18px 0 6px;
+  }
+  .brand{display:flex; align-items:center; gap:13px; min-width:0}
+  .mark{
+    flex:0 0 auto; width:52px; height:52px; border-radius:12px;
+    background:var(--orange); display:grid; place-items:center;
+  }
+  .mark svg{width:32px;height:32px}
+  .brand-name{
+    font-family:"Barlow Condensed",sans-serif; font-weight:700; font-size:27px;
+    letter-spacing:.06em; line-height:1; text-transform:uppercase; white-space:nowrap;
+  }
+  .brand-name em{font-style:normal;color:var(--orange)}
+  .brand-sub{font-size:12.5px; color:var(--hero-muted); letter-spacing:.14em; text-transform:uppercase; margin-top:4px}
+  .top-call{
+    display:none; align-items:center; gap:8px; text-decoration:none; font-weight:700;
+    border:2px solid rgba(255,255,255,.35); border-radius:999px; padding:10px 20px; min-height:48px;
+    white-space:nowrap;
+  }
+  .top-call:hover{border-color:var(--orange); color:#ffb38f}
+  @media (min-width:760px){ .top-call{display:inline-flex} }
+
+  .hero-main{padding:34px 0 52px; max-width:720px}
+  .hero h1{
+    font-family:"Barlow Condensed",sans-serif; font-weight:700; text-transform:uppercase;
+    font-size:clamp(46px,11vw,84px); line-height:.98; letter-spacing:.01em; margin:0 0 16px;
+  }
+  .hero h1 .accent{color:var(--orange)}
+  .hero p.lede{font-size:19px; color:var(--hero-muted); margin:0 0 26px; max-width:34em}
+  .hero p.lede strong{color:var(--hero-text)}
+  .cta-row{display:flex; flex-wrap:wrap; gap:12px}
+  .btn{
+    display:inline-flex; align-items:center; justify-content:center; gap:9px;
+    min-height:54px; padding:13px 26px; border-radius:12px; text-decoration:none;
+    font-weight:700; font-size:17px; border:2px solid transparent;
+  }
+  .btn svg{width:20px;height:20px;flex:0 0 auto}
+  .btn-call{background:var(--orange); color:#fff}
+  .btn-call:hover{background:var(--orange-dark)}
+  .btn-ghost{border-color:rgba(255,255,255,.4); color:var(--hero-text)}
+  .btn-ghost:hover{border-color:#fff}
+  .btn-dark{background:var(--steel); color:#fff}
+  @media (prefers-color-scheme: dark){ .btn-dark{background:#ece9e2;color:#171a1e} }
+  .hero-addr{margin-top:22px; color:var(--hero-muted); font-size:15.5px}
+  .hero-addr a{color:var(--hero-text); font-weight:600}
+
+  /* Rating strip */
+  .rating-strip{background:var(--card); border-bottom:1px solid var(--line)}
+  .rating-inner{
+    display:flex; flex-wrap:wrap; align-items:center; gap:10px 26px; padding-top:18px; padding-bottom:18px;
+  }
+  .rating-score{
+    font-family:"Barlow Condensed",sans-serif; font-size:44px; font-weight:700; line-height:1;
+    display:flex; align-items:center; gap:10px;
+  }
+  .stars{color:var(--amber); font-size:24px; letter-spacing:2px; line-height:1}
+  .rating-meta{color:var(--muted); font-size:15px; line-height:1.45}
+  .rating-meta strong{color:var(--ink)}
+
+  /* Sections */
+  section{padding:44px 0 8px}
+  h2{
+    font-family:"Barlow Condensed",sans-serif; font-weight:700; text-transform:uppercase;
+    font-size:clamp(30px,6vw,40px); letter-spacing:.03em; line-height:1.05; margin:0 0 8px;
+  }
+  h2 .accent{color:var(--orange)}
+  .section-lede{color:var(--muted); margin:0 0 24px; max-width:40em}
+
+  .reviews{display:grid; gap:16px}
+  @media (min-width:760px){ .reviews{grid-template-columns:1fr 1fr} }
+  .review{
+    background:var(--card); border:1px solid var(--line); border-radius:16px;
+    padding:24px 24px 20px; margin:0; display:flex; flex-direction:column; gap:14px;
+  }
+  .review .stars{font-size:19px}
+  .review blockquote{margin:0; font-size:19px; line-height:1.5; font-weight:500}
+  .review figcaption{margin-top:auto; color:var(--muted); font-size:14px}
+  .review figcaption strong{color:var(--ink)}
+  .source-note{color:var(--muted); font-size:14px; margin:16px 0 0}
+
+  .call-card{
+    background:var(--steel); color:var(--hero-text); border-radius:18px;
+    padding:30px 26px; display:grid; gap:18px;
+  }
+  @media (min-width:760px){
+    .call-card{grid-template-columns:1fr auto; align-items:center; padding:36px 40px}
+  }
+  .call-card h2{color:var(--hero-text); margin:0 0 6px}
+  .call-card p{margin:0; color:var(--hero-muted); max-width:36em}
+  .call-card .phone-big{
+    font-family:"Barlow Condensed",sans-serif; font-size:clamp(34px,8vw,46px); font-weight:700;
+    letter-spacing:.04em; color:#fff; text-decoration:none; display:inline-block; line-height:1.1;
+  }
+  .call-card .phone-big:hover{color:#ffb38f}
+
+  .visit-grid{display:grid; gap:16px; padding-bottom:44px}
+  @media (min-width:760px){ .visit-grid{grid-template-columns:1fr 1fr} }
+  .panel{background:var(--card); border:1px solid var(--line); border-radius:16px; padding:24px}
+  .panel h3{
+    font-family:"Barlow Condensed",sans-serif; text-transform:uppercase; letter-spacing:.05em;
+    font-size:22px; margin:0 0 12px;
+  }
+  .panel p{margin:0 0 10px}
+  .panel .big-addr{font-size:19px; font-weight:600; line-height:1.45}
+  .panel a.inline{font-weight:700; color:var(--orange-dark)}
+  @media (prefers-color-scheme: dark){ .panel a.inline{color:#ff9a66} }
+  .hours-warn{
+    display:inline-block; background:var(--amber); color:#241a02; font-weight:700;
+    font-size:13px; letter-spacing:.05em; text-transform:uppercase;
+    padding:4px 10px; border-radius:999px; margin-bottom:12px;
+  }
+  .hours-list{margin:0; padding:0; list-style:none}
+  .hours-list li{
+    display:flex; justify-content:space-between; gap:16px; padding:9px 0;
+    border-top:1px solid var(--line); font-size:15.5px;
+  }
+  .hours-list li:first-child{border-top:none; padding-top:0}
+  .hours-list .src{color:var(--muted)}
+  .hours-list .val{font-weight:600; text-align:right}
+  .panel .btn{margin-top:8px}
+
+  footer{
+    border-top:1px solid var(--line); padding:28px 0 40px; color:var(--muted); font-size:14px;
+  }
+  footer .foot-brand{
+    font-family:"Barlow Condensed",sans-serif; text-transform:uppercase; letter-spacing:.06em;
+    font-size:20px; font-weight:700; color:var(--ink); margin-bottom:8px;
+  }
+  footer p{margin:0 0 8px; max-width:52em}
+
+  /* Sticky mobile action bar */
+  .sticky-bar{
+    position:fixed; left:0; right:0; bottom:0; z-index:50;
+    display:grid; grid-template-columns:1.4fr 1fr; gap:10px;
+    padding:10px 14px calc(10px + max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)));
+    background:color-mix(in srgb, var(--paper) 88%, transparent);
+    backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px);
+    border-top:1px solid var(--line);
+  }
+  .sticky-bar .btn{min-height:52px; padding:12px 16px; font-size:16.5px}
+  .sticky-bar .btn-dir{background:var(--card); color:var(--ink); border-color:var(--line)}
+  @media (min-width:760px){ .sticky-bar{display:none} }
+</style>
+</head>
+<body>
+
+<div class="demo-banner">Demo draft — not the official website <span>· A sample homepage prepared for the shop to review</span></div>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="topbar">
+      <div class="brand">
+        <div class="mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4.5 4.5 0 0 0-6 6L3 18l3 3 5.7-5.7a4.5 4.5 0 0 0 6-6L14 13l-3-3 3.7-3.7z"/></svg>
+        </div>
+        <div>
+          <div class="brand-name">Auto Repair <em>Fife</em></div>
+          <div class="brand-sub">Fife, Washington</div>
+        </div>
+      </div>
+      <a class="top-call" href="tel:+12539263063">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        (253) 926-3063
+      </a>
+    </div>
+
+    <div class="hero-main">
+      <h1>Auto repair<br>in <span class="accent">Fife.</span></h1>
+      <p class="lede">Honest work and clear explanations — that's what customers say about this shop. <strong>Call about your repair</strong> and talk it through before you bring the car in.</p>
+      <div class="cta-row">
+        <a class="btn btn-call" href="tel:+12539263063">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          Call (253) 926-3063
+        </a>
+        <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Auto+Repair+Fife+415+54th+Ave+E+Fife+WA+98424" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          Get directions
+        </a>
+      </div>
+      <p class="hero-addr">415 54th Ave E, Fife, WA 98424 · Hours vary by listing — <a href="tel:+12539263063">call to confirm</a> before you come.</p>
+    </div>
+  </div>
+</header>
+
+<div class="rating-strip">
+  <div class="wrap rating-inner">
+    <div class="rating-score">4.1 <span class="stars" aria-label="4.1 out of 5 stars">★★★★☆</span></div>
+    <p class="rating-meta" style="margin:0"><strong>7 reviews</strong> on Birdeye<br>Unclaimed listing — rating as shown there</p>
+  </div>
+</div>
+
+<main class="wrap">
+
+  <section aria-labelledby="reviews-h">
+    <h2 id="reviews-h">What customers <span class="accent">say</span></h2>
+    <p class="section-lede">Real reviews from public listings, quoted as written.</p>
+    <div class="reviews">
+      <figure class="review">
+        <blockquote>&ldquo;George and family is very nice with fair pricing&rdquo;</blockquote>
+        <figcaption><strong>Customer review</strong> · via Birdeye</figcaption>
+      </figure>
+      <figure class="review">
+        <blockquote>&ldquo;George (the mechanic) is super knowledgeable and very honest&hellip; explains things very clearly&rdquo;</blockquote>
+        <figcaption><strong>Customer review</strong> · via loc8nearme / Google</figcaption>
+      </figure>
+    </div>
+    <p class="source-note">Overall rating 4.1 from 7 reviews on Birdeye (unclaimed listing). See the source listings for full text.</p>
+  </section>
+
+  <section aria-labelledby="repair-h">
+    <div class="call-card">
+      <div>
+        <h2 id="repair-h">Need a repair?</h2>
+        <p>This is a general auto repair shop. The fastest way to find out about your car is to call, describe what's going on, and ask about your repair.</p>
+      </div>
+      <div>
+        <a class="phone-big" href="tel:+12539263063">(253) 926-3063</a>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="visit-h">
+    <h2 id="visit-h">Visit the <span class="accent">shop</span></h2>
+    <p class="section-lede">Find us on 54th Ave E in Fife.</p>
+    <div class="visit-grid">
+      <div class="panel">
+        <h3>Address</h3>
+        <p class="big-addr">Auto Repair Fife<br>415 54th Ave E<br>Fife, WA 98424</p>
+        <p>Phone: <a class="inline" href="tel:+12539263063">(253) 926-3063</a></p>
+        <a class="btn btn-dark" href="https://www.google.com/maps/search/?api=1&amp;query=Auto+Repair+Fife+415+54th+Ave+E+Fife+WA+98424" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          Get directions
+        </a>
+      </div>
+      <div class="panel">
+        <h3>Hours</h3>
+        <span class="hours-warn">Call to confirm</span>
+        <p>Public listings don't agree on this shop's hours, so please call <a class="inline" href="tel:+12539263063">(253) 926-3063</a> to confirm before you come by.</p>
+        <ul class="hours-list">
+          <li><span class="src">One listing shows</span><span class="val">Mon–Fri 9:00 AM – 6:00 PM<br>Sat &amp; Sun closed</span></li>
+          <li><span class="src">Another listing shows</span><span class="val">7:30 AM – 5:30 PM</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-brand">Auto Repair Fife</div>
+    <p>415 54th Ave E, Fife, WA 98424 · <a href="tel:+12539263063">(253) 926-3063</a></p>
+    <p><strong>Demo draft — not the official website.</strong> This sample homepage was prepared for the shop to review. The logo mark and colors shown here are a design proposal, not the shop's verified sign or branding, and would be swapped to match the real sign. Reviews and the 4.1-star / 7-review rating are quoted from public listings (Birdeye, unclaimed; loc8nearme / Google). Listed hours conflict between sources — call the shop to confirm.</p>
+  </div>
+</footer>
+
+<nav class="sticky-bar" aria-label="Quick actions">
+  <a class="btn btn-call" href="tel:+12539263063">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+    Call the shop
+  </a>
+  <a class="btn btn-dir" href="https://www.google.com/maps/search/?api=1&amp;query=Auto+Repair+Fife+415+54th+Ave+E+Fife+WA+98424" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+    Directions
+  </a>
+</nav>
+
+</body>
+</html>
