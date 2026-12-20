@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Ichiban Teriyaki — Fife, WA (Demo Draft)</title>
+<meta name="description" content="Demo draft homepage for Ichiban Teriyaki in Fife, WA. Teriyaki, wok, ramen and more. Mon–Sat 10 AM–9 PM." />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "Ichiban Teriyaki",
+  "alternateName": "Ichiban Teriyaki and Wok",
+  "servesCuisine": ["Japanese", "Chinese", "Korean"],
+  "telephone": "+1-253-922-1637",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "4500 Pacific Hwy E, Suite I",
+    "addressLocality": "Fife",
+    "addressRegion": "WA",
+    "postalCode": "98424",
+    "addressCountry": "US"
+  },
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+    "opens": "10:00",
+    "closes": "21:00"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.2",
+    "reviewCount": "65"
+  },
+  "menu": "https://www.clover.com/online-ordering/ichiban-teriyaki-fife",
+  "sameAs": [
+    "https://www.clover.com/online-ordering/ichiban-teriyaki-fife",
+    "https://www.doordash.com/store/ICHIBAN-TERIYAKI-Fife-34222806/"
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Archivo+Narrow:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f4f1ea; --surface:#fffdf8; --ink:#211a16; --muted:#6b5f55;
+    --line:#e2d9cb; --red:#b3271e; --red-dark:#8f1d16; --gold:#c98a2d;
+    --char:#171210; --char2:#241b16; --cream:#f7efe2;
+    --shadow:0 10px 30px rgba(33,26,22,.10);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#14100d; --surface:#1f1915; --ink:#f2e9db; --muted:#b8a894; --line:#3a2f26; --shadow:0 10px 30px rgba(0,0,0,.4); }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:"Archivo",system-ui,-apple-system,sans-serif;line-height:1.55;
+    padding-bottom:calc(76px + max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)));}
+  @media(min-width:760px){ body{padding-bottom:max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px));} }
+  a{color:inherit}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+
+  .demo-bar{background:var(--gold);color:#241703;text-align:center;font-weight:700;font-size:.85rem;padding:9px 16px;letter-spacing:.01em}
+  .demo-bar span{font-weight:500}
+
+  /* Hero */
+  .hero{background:radial-gradient(900px 480px at 85% -10%, #4a2418 0%, transparent 60%),linear-gradient(160deg,var(--char2),var(--char) 70%);color:var(--cream);overflow:hidden;position:relative}
+  .hero-inner{padding:44px 20px 40px;position:relative;z-index:1}
+  .sun{position:absolute;right:-70px;top:-70px;width:280px;height:280px;border-radius:50%;background:var(--red);opacity:.92}
+  .sun::after{content:"";position:absolute;inset:18px;border-radius:50%;border:2px solid rgba(247,239,226,.35)}
+  @media(min-width:760px){ .sun{width:380px;height:380px;right:4%;top:-120px} .hero-inner{padding:64px 20px 56px} }
+  .also{font-family:"Archivo Narrow",sans-serif;text-transform:uppercase;letter-spacing:.18em;font-size:.8rem;color:#e8c98f;margin:0 0 10px}
+  h1{margin:0;font-size:clamp(2.6rem,9vw,5rem);line-height:.95;font-weight:900;letter-spacing:-.01em;text-transform:uppercase}
+  h1 .thin{display:block;color:transparent;-webkit-text-stroke:2px var(--cream)}
+  .tagline{margin:16px 0 0;font-size:1.1rem;max-width:34rem;color:#e9dcc6}
+  .proposal-note{margin:18px 0 0;font-size:.82rem;color:#cbb99c;max-width:34rem;border-left:3px solid var(--gold);padding-left:12px}
+  .hero-meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+  .pill{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(247,239,226,.35);border-radius:999px;padding:8px 14px;font-size:.9rem;font-weight:600;min-height:38px}
+  .pill .dot{width:9px;height:9px;border-radius:50%;background:#7bc47f;flex:none}
+  .pill .dot.closed{background:#e0655a}
+  .stars{color:#f2b64f;letter-spacing:2px}
+  .cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:52px;padding:13px 24px;border-radius:12px;font-weight:800;font-size:1rem;text-decoration:none;border:2px solid transparent}
+  .btn-call{background:var(--red);color:#fff}
+  .btn-call:hover{background:var(--red-dark)}
+  .btn-order{background:var(--cream);color:#211a16}
+  .btn-ghost{border-color:rgba(247,239,226,.5);color:var(--cream)}
+  .btn svg{width:19px;height:19px;flex:none}
+
+  /* Sections */
+  section{padding:44px 0 8px}
+  h2{font-size:clamp(1.6rem,5vw,2.2rem);margin:0 0 6px;font-weight:900;text-transform:uppercase;letter-spacing:-.01em}
+  h2 .accent{color:var(--red)}
+  .lede{color:var(--muted);margin:0 0 24px;max-width:42rem}
+
+  .menu-grid{display:grid;gap:16px}
+  @media(min-width:760px){ .menu-grid{grid-template-columns:repeat(3,1fr)} }
+  .menu-card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:22px;box-shadow:var(--shadow)}
+  .menu-card h3{margin:0 0 4px;font-size:1.05rem;text-transform:uppercase;letter-spacing:.06em;color:var(--red)}
+  .menu-card .sub{margin:0 0 14px;font-size:.88rem;color:var(--muted)}
+  .menu-card ul{list-style:none;margin:0;padding:0}
+  .menu-card li{padding:9px 0;border-top:1px dashed var(--line);font-weight:600;display:flex;justify-content:space-between;gap:10px}
+  .menu-card li:first-child{border-top:none}
+  .menu-note{margin:18px 0 0;color:var(--muted);font-size:.95rem}
+  .menu-note a{font-weight:700;color:var(--red);padding:6px 2px;display:inline-block}
+
+  .order-band{margin-top:36px;background:linear-gradient(140deg,var(--red-dark),var(--red));color:#fff;border-radius:18px;padding:28px 24px;display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between}
+  .order-band h3{margin:0 0 4px;font-size:1.35rem}
+  .order-band p{margin:0;color:#ffd9d2;max-width:30rem}
+  .order-band .btn{background:#fff;color:var(--red-dark)}
+  .order-band .btn-alt{background:transparent;border-color:rgba(255,255,255,.6);color:#fff}
+
+  .reviews-grid{display:grid;gap:16px}
+  @media(min-width:760px){ .reviews-grid{grid-template-columns:1fr 1fr} }
+  .review{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:22px;box-shadow:var(--shadow);margin:0}
+  .review .stars{font-size:.95rem}
+  .review blockquote{margin:10px 0 14px;font-size:1.05rem;line-height:1.5}
+  .review figcaption{color:var(--muted);font-size:.88rem;font-weight:600}
+  .rating-line{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:0 0 22px;font-weight:700}
+  .rating-line .big{font-size:2rem;font-weight:900;line-height:1}
+  .rating-line .src{color:var(--muted);font-weight:500;font-size:.9rem}
+
+  .visit-grid{display:grid;gap:16px;padding-bottom:44px}
+  @media(min-width:760px){ .visit-grid{grid-template-columns:1.1fr .9fr} }
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:24px;box-shadow:var(--shadow)}
+  .card h3{margin:0 0 12px;text-transform:uppercase;letter-spacing:.06em;font-size:1rem;color:var(--red)}
+  .addr{font-size:1.15rem;font-weight:700;margin:0 0 4px}
+  .card p{margin:0 0 14px;color:var(--muted)}
+  .card .btn{min-height:48px}
+  .btn-dir{background:var(--ink);color:var(--bg)}
+  .phone-big{display:block;font-size:1.5rem;font-weight:900;text-decoration:none;margin:2px 0 14px;min-height:40px}
+  table.hours{width:100%;border-collapse:collapse;font-size:.98rem}
+  table.hours td{padding:8px 0;border-top:1px dashed var(--line)}
+  table.hours tr:first-child td{border-top:none}
+  table.hours td:last-child{text-align:right;font-weight:600}
+  table.hours tr.today td{color:var(--red);font-weight:800}
+  table.hours tr.today td:first-child::after{content:" · today";font-weight:600;font-size:.82rem}
+
+  footer{background:var(--char);color:#cbb99c;padding:30px 0 calc(30px + max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)));margin-top:8px}
+  footer .name{color:var(--cream);font-weight:900;text-transform:uppercase;font-size:1.1rem;margin:0 0 6px}
+  footer p{margin:0 0 6px;font-size:.9rem;max-width:44rem}
+  footer a{color:#e8c98f;padding:6px 2px;display:inline-block}
+
+  /* Sticky mobile call bar */
+  .call-bar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:flex;gap:10px;
+    padding:10px 14px calc(10px + max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)));
+    background:color-mix(in srgb, var(--surface) 92%, transparent);backdrop-filter:blur(10px);border-top:1px solid var(--line)}
+  .call-bar a{flex:1;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;border-radius:12px;font-weight:800;text-decoration:none;font-size:1rem}
+  .call-bar .cb-call{background:var(--red);color:#fff;flex:1.4}
+  .call-bar .cb-order{border:2px solid var(--ink);color:var(--ink)}
+  .call-bar svg{width:18px;height:18px}
+  @media(min-width:760px){ .call-bar{display:none} }
+</style>
+</head>
+<body>
+
+<div class="demo-bar">Demo draft — not the official website <span>· built to show what Ichiban Teriyaki's own page could look like</span></div>
+
+<header class="hero">
+  <div class="sun" aria-hidden="true"></div>
+  <div class="wrap hero-inner">
+    <p class="also">Fife, Washington · also listed as Ichiban Teriyaki and Wok</p>
+    <h1>Ichiban <span class="thin">Teriyaki</span></h1>
+    <p class="tagline">Teriyaki, Chinese and Korean dishes on Pacific Hwy E — chicken, beef and pork teriyaki, katsu, ramen, wok combos and bento, cooked to order.</p>
+    <p class="proposal-note">Logo and colors on this draft are a proposal only — no verified photo of the shop's real sign was found online. They'd be swapped to match the real sign before launch.</p>
+    <div class="hero-meta">
+      <span class="pill"><span class="dot" id="openDot"></span><span id="openText">Mon–Sat 10 AM–9 PM · Sun closed</span></span>
+      <span class="pill"><span class="stars" aria-hidden="true">★★★★☆</span> 4.2 · 65 ratings on Restaurantji</span>
+    </div>
+    <div class="cta-row">
+      <a class="btn btn-call" href="tel:+12539221637">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        Call (253) 922-1637
+      </a>
+      <a class="btn btn-order" href="https://www.clover.com/online-ordering/ichiban-teriyaki-fife" target="_blank" rel="noopener">Order online</a>
+      <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Ichiban+Teriyaki+4500+Pacific+Hwy+E+Ste+I+Fife+WA+98424" target="_blank" rel="noopener">Get directions</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section id="menu" aria-labelledby="menu-h">
+    <h2 id="menu-h">On the <span class="accent">menu</span></h2>
+    <p class="lede">A mix of Japanese teriyaki, Chinese wok dishes and Korean favorites. This draft lists the dishes only — current prices live on the ordering page.</p>
+    <div class="menu-grid">
+      <div class="menu-card">
+        <h3>Teriyaki &amp; Grill</h3>
+        <p class="sub">The namesakes, plus the crispy stuff.</p>
+        <ul>
+          <li>Chicken teriyaki</li>
+          <li>Beef teriyaki</li>
+          <li>Pork teriyaki</li>
+          <li>Spicy chicken</li>
+          <li>Chicken katsu</li>
+          <li>Beef short ribs</li>
+          <li>Bento special</li>
+        </ul>
+      </div>
+      <div class="menu-card">
+        <h3>Wok, Rice &amp; Noodles</h3>
+        <p class="sub">From the wok side of the kitchen.</p>
+        <ul>
+          <li>Wok combos</li>
+          <li>Fried rice</li>
+          <li>Yakisoba &amp; noodles</li>
+          <li>Ramen</li>
+        </ul>
+      </div>
+      <div class="menu-card">
+        <h3>Starters &amp; Soups</h3>
+        <p class="sub">The comfort-food end of the menu.</p>
+        <ul>
+          <li>Gyoza</li>
+          <li>Lumpia</li>
+          <li>Egg rolls</li>
+          <li>Shrimp tempura</li>
+          <li>Wonton soup</li>
+          <li>Miso soup</li>
+        </ul>
+      </div>
+    </div>
+    <p class="menu-note">Want the full menu with prices? <a href="https://www.clover.com/online-ordering/ichiban-teriyaki-fife" target="_blank" rel="noopener">See it on Clover →</a> or call <a href="tel:+12539221637">(253) 922-1637</a> and ask what's on today.</p>
+
+    <div class="order-band">
+      <div>
+        <h3>Hungry now?</h3>
+        <p>Order ahead online and skip the wait, or get it delivered.</p>
+      </div>
+      <div class="cta-row" style="margin-top:0">
+        <a class="btn" href="https://www.clover.com/online-ordering/ichiban-teriyaki-fife" target="_blank" rel="noopener">Order on Clover</a>
+        <a class="btn btn-alt" href="https://www.doordash.com/store/ICHIBAN-TERIYAKI-Fife-34222806/" target="_blank" rel="noopener">DoorDash</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews" aria-labelledby="reviews-h">
+    <h2 id="reviews-h">What Fife <span class="accent">says</span></h2>
+    <p class="rating-line"><span class="big">4.2</span> <span class="stars" aria-hidden="true">★★★★☆</span> <span class="src">65 ratings on Restaurantji (updated Oct 8, 2026)</span></p>
+    <div class="reviews-grid">
+      <figure class="review">
+        <span class="stars" aria-hidden="true">★★★★★</span>
+        <blockquote>“This place is great and the customer service was excellent. Very friendly staff.”</blockquote>
+        <figcaption>Restaurantji review · October 2026</figcaption>
+      </figure>
+      <figure class="review">
+        <span class="stars" aria-hidden="true">★★★★★</span>
+        <blockquote>“This is my favorite place to eat. I enjoy coming here for their wonton soup…”</blockquote>
+        <figcaption>Restaurantji review</figcaption>
+      </figure>
+      <figure class="review">
+        <span class="stars" aria-hidden="true">★★★★★</span>
+        <blockquote>“Food tastes great with hefty portions… quick in getting my order out. Only 15 minutes…”</blockquote>
+        <figcaption>Michael · via Wanderlog</figcaption>
+      </figure>
+      <figure class="review">
+        <span class="stars" aria-hidden="true">★★★★★</span>
+        <blockquote>“My favorite teriyaki place to order from. Wonton &amp; Miso soups whenever I'm sick or want comfort food.”</blockquote>
+        <figcaption>Siobhán O. · DoorDash review</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="visit" aria-labelledby="visit-h">
+    <h2 id="visit-h">Come <span class="accent">by</span></h2>
+    <p class="lede">Suite I at 4500 Pacific Hwy E, in Fife.</p>
+    <div class="visit-grid">
+      <div class="card">
+        <h3>Find us</h3>
+        <p class="addr">Ichiban Teriyaki<br>4500 Pacific Hwy E, Suite I<br>Fife, WA 98424</p>
+        <a class="phone-big" href="tel:+12539221637">(253) 922-1637</a>
+        <a class="btn btn-dir" href="https://www.google.com/maps/search/?api=1&amp;query=Ichiban+Teriyaki+4500+Pacific+Hwy+E+Ste+I+Fife+WA+98424" target="_blank" rel="noopener">Get directions</a>
+      </div>
+      <div class="card">
+        <h3>Hours</h3>
+        <table class="hours" id="hoursTable">
+          <tr data-day="1"><td>Monday</td><td>10 AM – 9 PM</td></tr>
+          <tr data-day="2"><td>Tuesday</td><td>10 AM – 9 PM</td></tr>
+          <tr data-day="3"><td>Wednesday</td><td>10 AM – 9 PM</td></tr>
+          <tr data-day="4"><td>Thursday</td><td>10 AM – 9 PM</td></tr>
+          <tr data-day="5"><td>Friday</td><td>10 AM – 9 PM</td></tr>
+          <tr data-day="6"><td>Saturday</td><td>10 AM – 9 PM</td></tr>
+          <tr data-day="0"><td>Sunday</td><td>Closed</td></tr>
+        </table>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="name">Ichiban Teriyaki</p>
+    <p>4500 Pacific Hwy E, Suite I, Fife, WA 98424 · <a href="tel:+12539221637">(253) 922-1637</a> · Mon–Sat 10 AM–9 PM, Sun closed</p>
+    <p>Demo draft — not the official website. Name, menu items, hours and reviews are the shop's real details from public listings (Restaurantji, Clover, DoorDash, Wanderlog); the logo treatment and colors are a proposal to be replaced with the shop's real sign.</p>
+  </div>
+</footer>
+
+<nav class="call-bar" aria-label="Quick actions">
+  <a class="cb-call" href="tel:+12539221637">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+    Call now
+  </a>
+  <a class="cb-order" href="https://www.clover.com/online-ordering/ichiban-teriyaki-fife" target="_blank" rel="noopener">Order online</a>
+</nav>
+
+<script>
+(function(){
+  // Hours: Mon–Sat 10:00–21:00, Sun closed (shop local time = viewer's clock).
+  var now = new Date();
+  var day = now.getDay();
+  var mins = now.getHours()*60 + now.getMinutes();
+  var open = day !== 0 && mins >= 600 && mins < 1260;
+  var dot = document.getElementById('openDot');
+  var text = document.getElementById('openText');
+  if (open) {
+    text.textContent = 'Open now · closes 9 PM today';
+  } else {
+    dot.classList.add('closed');
+    if (day === 0) text.textContent = 'Closed Sundays · open Mon 10 AM';
+    else if (mins < 600) text.textContent = 'Opens today at 10 AM · Mon–Sat 10–9';
+    else text.textContent = day === 6 ? 'Closed · opens Mon 10 AM' : 'Closed · opens tomorrow 10 AM';
+  }
+  var rows = document.querySelectorAll('#hoursTable tr');
+  for (var i=0;i<rows.length;i++){
+    if (parseInt(rows[i].getAttribute('data-day'),10) === day) rows[i].classList.add('today');
+  }
+})();
+</script>
+</body>
+</html>
