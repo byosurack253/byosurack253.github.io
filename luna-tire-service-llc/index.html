@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='29' fill='%23111'/%3E%3Ccircle cx='32' cy='32' r='15' fill='none' stroke='%23f26a00' stroke-width='6'/%3E%3Ccircle cx='32' cy='32' r='4' fill='%23fff'/%3E%3C/svg%3E">
+<title>Luna Tire Service LLC — Demo Homepage</title>
+<meta name="description" content="Demo draft homepage for Luna Tire Service LLC (Luna's Tires), 3038 River Rd E, Tacoma, WA. New and used tires, tire repair, wheel and rim repair.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Luna Tire Service LLC — Demo Homepage">
+<meta property="og:description" content="Demo draft homepage for Luna Tire Service LLC (Luna's Tires), 3038 River Rd E, Tacoma, WA. New and used tires, tire repair, wheel and rim repair.">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AutoRepair",
+  "name": "Luna Tire Service LLC",
+  "alternateName": "Luna's Tires",
+  "description": "Tire dealer and repair shop on River Road in Tacoma. New tires installed, used tires, tire repair, wheel and rim repair, and automotive parts.",
+  "telephone": "+1-253-235-5563",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "3038 River Rd E",
+    "addressLocality": "Tacoma",
+    "addressRegion": "WA",
+    "postalCode": "98443",
+    "addressCountry": "US"
+  },
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+    "opens": "09:00",
+    "closes": "18:00"
+  },
+  "makesOffer": [
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "New Tires, Installed" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Used Tires" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Tire Repair" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Wheel & Rim Repair" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Automotive Parts" } }
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f4f2ee; --surface:#ffffff; --ink:#141414; --muted:#5c5c58;
+  --orange:#f26a00; --orange-dark:#c65300; --black:#111111; --line:#e3ded4;
+  --hero-bg:#ffffff; --tread:#141414;
+  color-scheme:light dark;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#131311;--surface:#1d1d1a;--ink:#f5f2ec;--muted:#b8b3a8;--line:#33312c;--hero-bg:#1a1a18;--tread:#f5f2ec;--orange:#ff7d1a}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Archivo",system-ui,sans-serif;line-height:1.55;padding-bottom:calc(84px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.demo-bar{background:var(--black);color:#fff;text-align:center;font-weight:700;font-size:.86rem;letter-spacing:.04em;padding:10px 16px}
+.demo-bar span{color:#ffb27a}
+header.site{background:var(--hero-bg);border-bottom:4px solid var(--orange)}
+.site-in{display:flex;align-items:center;gap:14px;padding-top:14px;padding-bottom:14px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto;min-height:44px}
+.brand-name{font-family:"Oswald",sans-serif;font-weight:700;font-size:1.35rem;letter-spacing:.02em;line-height:1;text-transform:uppercase}
+.brand-name em{font-style:normal;color:var(--orange)}
+.brand-sub{font-size:.72rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-top:3px}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav a{text-decoration:none;font-weight:600;font-size:.95rem;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center;border-radius:8px}
+nav a:hover{background:var(--bg)}
+.call-btn{display:inline-flex;align-items:center;gap:8px;background:var(--orange);color:#fff;text-decoration:none;font-weight:800;padding:12px 18px;border-radius:10px;min-height:48px}
+.call-btn:hover{background:var(--orange-dark)}
+/* Hero — white building, black & orange sign lettering */
+.hero{background:var(--hero-bg);overflow:hidden;position:relative}
+.hero-in{display:grid;grid-template-columns:1.25fr .75fr;gap:32px;align-items:center;padding-top:52px;padding-bottom:46px}
+.eyebrow{font-weight:800;letter-spacing:.16em;text-transform:uppercase;font-size:.78rem;color:var(--orange-dark)}
+@media(prefers-color-scheme:dark){.eyebrow{color:var(--orange)}}
+h1{font-family:"Oswald",sans-serif;text-transform:uppercase;line-height:.95;margin:10px 0 14px;font-size:clamp(3rem,9vw,5.6rem);font-weight:700;letter-spacing:.01em}
+h1 .o{color:var(--orange)}
+.hero p.lede{font-size:1.15rem;color:var(--muted);max-width:34rem;margin:0 0 22px}
+.hero-ctas{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:800;padding:14px 20px;border-radius:10px;min-height:52px;font-size:1rem}
+.btn-primary{background:var(--orange);color:#fff}
+.btn-primary:hover{background:var(--orange-dark)}
+.btn-ghost{border:2px solid var(--ink);color:var(--ink)}
+.status{display:inline-flex;align-items:center;gap:8px;margin-top:18px;font-weight:700;font-size:.95rem}
+.dot{width:11px;height:11px;border-radius:50%;background:#9a958a;flex:none}
+.dot.open{background:#1d9e4b;box-shadow:0 0 0 4px rgba(29,158,75,.18)}
+.tire-art{display:flex;justify-content:center}
+.tire-art svg{width:min(320px,72vw);height:auto}
+.tread-strip{height:18px;background:repeating-linear-gradient(-55deg,var(--tread) 0 14px,transparent 14px 28px);opacity:.9}
+section{padding:52px 0}
+h2{font-family:"Oswald",sans-serif;text-transform:uppercase;font-size:clamp(1.7rem,4.5vw,2.4rem);margin:0 0 8px;line-height:1.05}
+h2 .o{color:var(--orange)}
+.section-sub{color:var(--muted);max-width:42rem;margin:0 0 28px}
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-top:5px solid var(--orange);border-radius:14px;padding:22px}
+.card h3{margin:0 0 8px;font-size:1.12rem}
+.card p{margin:0;color:var(--muted)}
+.card .num{font-family:"Oswald",sans-serif;font-weight:700;color:var(--orange);font-size:.9rem;letter-spacing:.12em}
+.quote{background:var(--black);color:#fff;border-radius:18px;padding:34px;position:relative}
+.quote blockquote{margin:0;font-size:clamp(1.25rem,3.4vw,1.7rem);font-weight:600;line-height:1.4;max-width:46rem}
+.quote blockquote .o{color:#ff9a4d}
+.quote figcaption{margin-top:18px;color:#cfcbc2;font-size:.95rem}
+.quote .tag{display:inline-block;background:var(--orange);color:#fff;font-weight:800;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;padding:5px 10px;border-radius:999px;margin-bottom:16px}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:24px}
+.panel h3{margin:0 0 14px;font-family:"Oswald",sans-serif;text-transform:uppercase;letter-spacing:.03em}
+.hours{list-style:none;margin:0;padding:0}
+.hours li{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px solid var(--line)}
+.hours li:last-child{border-bottom:0}
+.hours li.today{font-weight:800}
+.hours li.today .day::after{content:" · Today";color:var(--orange-dark);font-weight:800}
+@media(prefers-color-scheme:dark){.hours li.today .day::after{color:var(--orange)}}
+.addr{font-size:1.1rem;font-weight:700;margin:0 0 6px}
+.muted{color:var(--muted)}
+.panel .btn{margin-top:14px}
+footer{background:var(--black);color:#e8e4da;padding:36px 0 8px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between;align-items:flex-start}
+footer a{color:#ffb27a;font-weight:700}
+.foot-note{width:100%;border-top:1px solid #333;padding-top:16px;font-size:.88rem;color:#b8b3a8}
+.sticky-call{position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--surface);border-top:1px solid var(--line);padding:10px 16px calc(10px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));display:flex;gap:10px}
+.sticky-call a{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;font-weight:800;border-radius:10px;min-height:52px;font-size:1.02rem}
+.sticky-call .sc-call{background:var(--orange);color:#fff}
+.sticky-call .sc-dir{border:2px solid var(--ink);color:var(--ink);flex:.62}
+@media(max-width:760px){
+  .hero-in{grid-template-columns:1fr;padding-top:24px;padding-bottom:28px;gap:4px}
+  .tire-art{order:-1;justify-content:flex-start}
+  .tire-art svg{width:104px}
+  h1{font-size:3.1rem}
+  .visit{grid-template-columns:1fr}
+  nav{display:none}
+  .quote{padding:26px 22px}
+  section{padding:40px 0}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<div class="demo-bar">Demo draft — <span>not the official website</span> of Luna Tire Service LLC</div>
+
+<header class="site">
+  <div class="wrap site-in">
+    <a class="brand" href="#top" aria-label="Luna's Tires — back to top">
+      <svg width="46" height="46" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="29" fill="#111"/><circle cx="32" cy="32" r="29" fill="none" stroke="#f26a00" stroke-width="3" stroke-dasharray="5 4"/><circle cx="32" cy="32" r="15" fill="none" stroke="#f26a00" stroke-width="6"/><circle cx="32" cy="32" r="4.5" fill="#fff"/></svg>
+      <span><span class="brand-name">Luna&rsquo;s <em>Tires</em></span><span class="brand-sub" style="display:block">Luna Tire Service LLC</span></span>
+    </a>
+    <nav aria-label="Page sections">
+      <a href="#services">Services</a>
+      <a href="#customers">Customers</a>
+      <a href="#visit">Hours &amp; Directions</a>
+    </nav>
+    <a class="call-btn" href="tel:+12532355563">&#128222; (253) 235-5563</a>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap hero-in">
+      <div>
+        <p class="eyebrow">3038 River Rd E &middot; Tacoma, WA</p>
+        <h1>Luna&rsquo;s<br><span class="o">Tires</span></h1>
+        <p class="lede">New tires installed, a decent selection of used tires, and tire repair — right on River Road in Tacoma. Call ahead and we&rsquo;ll help you find a set that fits your budget.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-primary" href="tel:+12532355563">&#128222; Call (253) 235-5563</a>
+          <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Luna+Tire+Service+LLC+3038+River+Rd+E+Tacoma+WA+98443" target="_blank" rel="noopener">Get Directions</a>
+        </div>
+        <p class="status"><span class="dot" id="statusDot" aria-hidden="true"></span><span id="statusText">Mon–Sat 9 AM–6 PM &middot; Sunday: call to confirm</span></p>
+      </div>
+      <div class="tire-art" aria-hidden="true">
+        <svg viewBox="0 0 200 200" role="img" aria-label="">
+          <circle cx="100" cy="100" r="92" fill="#111"/>
+          <circle cx="100" cy="100" r="92" fill="none" stroke="#f26a00" stroke-width="7" stroke-dasharray="12 9"/>
+          <circle cx="100" cy="100" r="62" fill="none" stroke="#2b2b2b" stroke-width="4"/>
+          <circle cx="100" cy="100" r="46" fill="none" stroke="#f26a00" stroke-width="13"/>
+          <g fill="#fff">
+            <circle cx="100" cy="72" r="6"/><circle cx="124" cy="86" r="6"/><circle cx="124" cy="114" r="6"/>
+            <circle cx="100" cy="128" r="6"/><circle cx="76" cy="114" r="6"/><circle cx="76" cy="86" r="6"/>
+          </g>
+          <circle cx="100" cy="100" r="11" fill="#fff"/>
+        </svg>
+      </div>
+    </div>
+    <div class="tread-strip" aria-hidden="true"></div>
+  </div>
+
+  <section id="services">
+    <div class="wrap">
+      <h2>What we <span class="o">do</span></h2>
+      <p class="section-sub">Tire dealer &amp; repair shop on River Road. Call for current sizes in stock — new and used inventory changes fast.</p>
+      <div class="services">
+        <article class="card"><p class="num">01</p><h3>New Tires, Installed</h3><p>New tires fitted and installed at the shop — full sets or replacements. Call with your size for what&rsquo;s available.</p></article>
+        <article class="card"><p class="num">02</p><h3>Used Tires</h3><p>A decent selection of used tires for drivers watching the budget. Ask what&rsquo;s on hand in your size.</p></article>
+        <article class="card"><p class="num">03</p><h3>Tire Repair</h3><p>Flat or leaking tire? Bring it by the shop on River Road and get it checked and repaired.</p></article>
+        <article class="card"><p class="num">04</p><h3>Wheel &amp; Rim Repair</h3><p>Wheel and rim repair to get you rolling straight again.</p></article>
+        <article class="card"><p class="num">05</p><h3>Automotive Parts</h3><p>Automotive parts available at the shop — call ahead to check on what you need.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="customers" style="padding-top:0">
+    <div class="wrap">
+      <figure class="quote" style="margin:0">
+        <span class="tag">Customer post</span>
+        <blockquote>&ldquo;Got four new tires here — <span class="o">affordable and budget-friendly</span>, with used-tire options too. Support the local shop.&rdquo;</blockquote>
+        <figcaption>— Jon Bodwell, Facebook / Threads post, August 2026, after having four new tires installed on his GMC Yukon at Luna&rsquo;s Tires.</figcaption>
+      </figure>
+      <p class="muted" style="margin-top:14px;font-size:.92rem">Star ratings and more customer reviews to be added here once confirmed with the owner.</p>
+    </div>
+  </section>
+
+  <section id="visit" style="padding-top:0">
+    <div class="wrap">
+      <h2>Visit the <span class="o">shop</span></h2>
+      <p class="section-sub">White building with the black-and-orange Luna&rsquo;s Tires sign, near the casino at the end of River Road.</p>
+      <div class="visit">
+        <div class="panel">
+          <h3>Hours</h3>
+          <ul class="hours" id="hoursList">
+            <li data-day="1"><span class="day">Monday</span><span>9:00 AM – 6:00 PM</span></li>
+            <li data-day="2"><span class="day">Tuesday</span><span>9:00 AM – 6:00 PM</span></li>
+            <li data-day="3"><span class="day">Wednesday</span><span>9:00 AM – 6:00 PM</span></li>
+            <li data-day="4"><span class="day">Thursday</span><span>9:00 AM – 6:00 PM</span></li>
+            <li data-day="5"><span class="day">Friday</span><span>9:00 AM – 6:00 PM</span></li>
+            <li data-day="6"><span class="day">Saturday</span><span>9:00 AM – 6:00 PM</span></li>
+            <li data-day="0"><span class="day">Sunday</span><span>Call to confirm</span></li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>Find us</h3>
+          <p class="addr">Luna Tire Service LLC</p>
+          <p class="muted" style="margin:0">3038 River Rd E<br>Tacoma, WA 98443</p>
+          <p style="margin:14px 0 0"><a href="tel:+12532355563" style="font-weight:800;font-size:1.15rem;text-decoration:none">(253) 235-5563</a></p>
+          <a class="btn btn-primary" href="https://www.google.com/maps/search/?api=1&amp;query=Luna+Tire+Service+LLC+3038+River+Rd+E+Tacoma+WA+98443" target="_blank" rel="noopener">Directions on Google Maps</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <p style="margin:0;font-family:'Oswald',sans-serif;font-size:1.25rem;text-transform:uppercase;font-weight:700">Luna&rsquo;s <span style="color:#ff7d1a">Tires</span></p>
+      <p style="margin:6px 0 0;color:#cfcbc2">Luna Tire Service LLC &middot; 3038 River Rd E, Tacoma, WA 98443</p>
+    </div>
+    <p style="margin:0"><a href="tel:+12532355563">(253) 235-5563</a><br><span style="color:#cfcbc2">Mon–Sat 9 AM–6 PM &middot; Sun: call to confirm</span></p>
+    <p class="foot-note">Demo draft prepared for the owner&rsquo;s review — not the official website. Sign look matched to the shop&rsquo;s real white building with black-and-orange &ldquo;LUNA&rsquo;S TIRES&rdquo; lettering and circular tire logo. Hours, services, and reviews to be confirmed with the owner before launch.</p>
+  </div>
+</footer>
+
+<div class="sticky-call">
+  <a class="sc-call" href="tel:+12532355563">&#128222; Call (253) 235-5563</a>
+  <a class="sc-dir" href="https://www.google.com/maps/search/?api=1&amp;query=Luna+Tire+Service+LLC+3038+River+Rd+E+Tacoma+WA+98443" target="_blank" rel="noopener">Directions</a>
+</div>
+
+<script>
+(function(){
+  var now=new Date(), day=now.getDay(), mins=now.getHours()*60+now.getMinutes();
+  var rows=document.querySelectorAll('#hoursList li');
+  for(var i=0;i<rows.length;i++){ if(+rows[i].getAttribute('data-day')===day) rows[i].classList.add('today'); }
+  var dot=document.getElementById('statusDot'), txt=document.getElementById('statusText');
+  if(day===0){
+    txt.textContent='Sunday hours aren\u2019t listed \u2014 call (253) 235-5563 to confirm.';
+  } else if(mins>=540 && mins<1080){
+    dot.classList.add('open');
+    txt.textContent='Open now \u00B7 closes 6:00 PM today';
+  } else if(mins<540){
+    txt.textContent='Opens 9:00 AM today \u00B7 Mon\u2013Sat 9 AM\u20136 PM';
+  } else {
+    txt.textContent= day===6 ? 'Closed for today \u00B7 Sunday: call to confirm' : 'Closed for today \u00B7 opens 9:00 AM tomorrow';
+  }
+})();
+</script>
+</body>
+</html>
