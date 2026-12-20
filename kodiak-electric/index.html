@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Kodiak Electric — Fife, WA (Demo Draft)</title>
+<meta name="description" content="Demo draft homepage for Kodiak Electric, electrician in Fife, WA. Generator installation and service, pool wiring, ceiling fans, lighting, troubleshooting and repair." />
+<!-- Structured data uses verified page facts only. Phone and hours are omitted
+     because directories conflict; licensing is unverified, so no claim is made. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Electrician",
+  "name": "Kodiak Electric",
+  "description": "Electrician in Fife, WA. Generator installation and service, pool wiring, ceiling fans, lighting, troubleshooting and repair.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "922 66th Ave E",
+    "addressLocality": "Fife",
+    "addressRegion": "WA",
+    "postalCode": "98424",
+    "addressCountry": "US"
+  },
+  "areaServed": {
+    "@type": "City",
+    "name": "Fife",
+    "address": {
+      "@type": "PostalAddress",
+      "addressRegion": "WA",
+      "addressCountry": "US"
+    }
+  },
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Services",
+    "itemListElement": [
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Generator Installation & Service" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Pool Wiring" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Ceiling Fan Installation" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Lighting Installation" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Troubleshooting & Repair" } }
+    ]
+  },
+  "sameAs": [
+    "https://reviews.birdeye.com/kodiak-electric-166919660417559",
+    "https://electriciansnearme.us/washington/fife/kodiak-electric-6e64cb0c-35923"
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --ink:#14181f; --paper:#f4f2ec; --card:#ffffff; --muted:#5b6068;
+    --line:#ddd8cc; --amber:#f5a800; --amber-dark:#b97a00;
+    --navy:#10151d; --navy2:#171e29; --hero-ink:#f5f2e9; --hero-muted:#b9bec9;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --ink:#ece9e0; --paper:#0d1015; --card:#161b23; --muted:#a3a9b4; --line:#262d38; --amber-dark:#f5a800; }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:"Barlow",system-ui,sans-serif;background:var(--paper);color:var(--ink);
+       padding-bottom:calc(64px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+  @media(min-width:760px){body{padding-bottom:0}}
+  a{color:inherit}
+  .wrap{max-width:1060px;margin:0 auto;padding:0 20px}
+  h1,h2,h3{font-family:"Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.02em;margin:0}
+
+  /* demo banner */
+  .demo-bar{background:var(--amber);color:#14181f;text-align:center;font-weight:700;font-size:.85rem;
+            letter-spacing:.06em;text-transform:uppercase;padding:9px 16px}
+
+  /* header / hero */
+  header{background:var(--navy);color:var(--hero-ink);position:relative;overflow:hidden}
+  header .bolts{position:absolute;inset:0;opacity:.10;pointer-events:none}
+  .topbar{position:relative;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:18px 0 6px;flex-wrap:wrap}
+  .brand{display:flex;align-items:center;gap:12px}
+  .mark{width:46px;height:46px;border-radius:10px;background:var(--amber);display:grid;place-items:center;flex:none}
+  .mark svg{width:26px;height:26px}
+  .brand .name{font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:1.55rem;text-transform:uppercase;line-height:1}
+  .brand .sub{font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;color:var(--hero-muted)}
+  .top-call{display:inline-flex;align-items:center;gap:8px;border:1.5px solid #39424f;border-radius:999px;
+            padding:10px 18px;text-decoration:none;font-weight:700;min-height:44px}
+  .top-call:hover{border-color:var(--amber)}
+  .hero{position:relative;padding:44px 0 52px;max-width:720px}
+  .hero .place{color:var(--amber);font-weight:700;letter-spacing:.24em;text-transform:uppercase;font-size:.82rem;margin:0 0 12px}
+  .hero h1{font-size:clamp(2.9rem,9vw,5.2rem);line-height:.95;font-weight:700}
+  .hero h1 .amp{color:var(--amber)}
+  .hero p.lede{color:var(--hero-muted);font-size:1.13rem;line-height:1.55;margin:18px 0 28px;max-width:560px}
+  .cta-row{display:flex;gap:12px;flex-wrap:wrap}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border-radius:12px;
+       padding:15px 26px;font-weight:700;font-size:1.05rem;text-decoration:none;min-height:52px}
+  .btn-call{background:var(--amber);color:#14181f}
+  .btn-call:hover{background:#ffb91f}
+  .btn-ghost{border:1.5px solid #39424f;color:var(--hero-ink)}
+  .btn-ghost:hover{border-color:var(--amber)}
+  .hero-note{margin-top:20px;font-size:.9rem;color:var(--hero-muted)}
+  .hero-note strong{color:var(--hero-ink)}
+
+  /* proposal strip */
+  .proposal{background:var(--navy2);color:var(--hero-muted);border-top:1px solid #262d38;font-size:.88rem}
+  .proposal .wrap{padding-top:12px;padding-bottom:12px}
+  .proposal strong{color:var(--amber)}
+
+  section{padding:52px 0}
+  .sec-head{margin-bottom:26px}
+  .sec-head .kick{color:var(--amber-dark);font-weight:700;letter-spacing:.22em;text-transform:uppercase;font-size:.78rem;margin:0 0 8px}
+  .sec-head h2{font-size:clamp(2rem,6vw,2.9rem);line-height:1}
+  .sec-head p{color:var(--muted);line-height:1.55;max-width:620px;margin:12px 0 0}
+
+  /* services */
+  .services{display:grid;grid-template-columns:1fr;gap:14px}
+  @media(min-width:640px){.services{grid-template-columns:1fr 1fr}}
+  @media(min-width:960px){.services{grid-template-columns:repeat(3,1fr)}}
+  .svc{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px}
+  .svc .icon{width:48px;height:48px;border-radius:12px;background:var(--navy);display:grid;place-items:center;margin-bottom:16px}
+  .svc .icon svg{width:26px;height:26px;stroke:var(--amber);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+  .svc h3{font-size:1.45rem;margin-bottom:8px}
+  .svc p{color:var(--muted);line-height:1.55;margin:0;font-size:.98rem}
+  .svc.call-card{background:var(--navy);border-color:var(--navy);color:var(--hero-ink);display:flex;flex-direction:column;justify-content:center}
+  .svc.call-card p{color:var(--hero-muted)}
+  .svc.call-card a{color:var(--amber);font-weight:700;font-size:1.35rem;text-decoration:none;margin-top:10px;display:inline-block;padding:6px 0}
+
+  /* reviews */
+  .reviews{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .rating-line{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:8px}
+  .rating-line .score{font-family:"Barlow Condensed",sans-serif;font-size:3.4rem;font-weight:700;line-height:1}
+  .stars{color:var(--amber);font-size:1.5rem;letter-spacing:.12em}
+  .rating-line .count{color:var(--muted);font-weight:600}
+  .quote{border-left:4px solid var(--amber);padding:6px 0 6px 20px;margin:26px 0 0;max-width:680px}
+  .quote p{font-size:1.25rem;line-height:1.5;margin:0 0 10px;font-weight:500}
+  .quote cite{color:var(--muted);font-style:normal;font-size:.92rem}
+  .quote cite a{color:var(--amber-dark);font-weight:600}
+  .flag-note{margin-top:26px;background:var(--paper);border:1px dashed var(--line);border-radius:12px;
+             padding:16px 18px;color:var(--muted);line-height:1.55;font-size:.95rem;max-width:720px}
+  .flag-note strong{color:var(--ink)}
+
+  /* visit / contact */
+  .visit-grid{display:grid;grid-template-columns:1fr;gap:14px}
+  @media(min-width:760px){.visit-grid{grid-template-columns:1.2fr 1fr}}
+  .panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px}
+  .panel h3{font-size:1.5rem;margin-bottom:14px}
+  .panel p{color:var(--muted);line-height:1.6;margin:0 0 10px}
+  .panel .big{color:var(--ink);font-size:1.15rem;font-weight:600}
+  .panel a.inline{color:var(--amber-dark);font-weight:700}
+  .hours-row{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px solid var(--line);font-size:.98rem}
+  .hours-row:last-of-type{border-bottom:none}
+  .hours-row span:first-child{font-weight:600}
+  .hours-row span:last-child{color:var(--muted);text-align:right}
+
+  /* owner confirm */
+  .owner{background:var(--navy);color:var(--hero-ink)}
+  .owner .sec-head p{color:var(--hero-muted)}
+  .owner .kick{color:var(--amber)}
+  .checks{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+  @media(min-width:760px){.checks{grid-template-columns:1fr 1fr}}
+  .checks li{background:var(--navy2);border:1px solid #262d38;border-radius:14px;padding:18px 20px;line-height:1.55;color:var(--hero-muted)}
+  .checks li strong{color:var(--hero-ink);display:block;margin-bottom:4px}
+
+  footer{padding:34px 0 44px;color:var(--muted);font-size:.9rem;line-height:1.6}
+  footer .fbrand{font-family:"Barlow Condensed",sans-serif;text-transform:uppercase;font-size:1.2rem;color:var(--ink);letter-spacing:.03em}
+  footer a{color:var(--amber-dark);font-weight:600}
+  .sources{margin-top:14px;font-size:.85rem}
+
+  /* sticky mobile call bar */
+  .callbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:flex;gap:10px;
+           padding:10px 14px calc(10px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+           background:color-mix(in srgb,var(--navy) 94%,transparent);backdrop-filter:blur(8px)}
+  .callbar a{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;border-radius:12px;
+             min-height:52px;font-weight:700;font-size:1.02rem;text-decoration:none}
+  .callbar .c-call{background:var(--amber);color:#14181f;flex:1.6}
+  .callbar .c-dir{border:1.5px solid #39424f;color:var(--hero-ink)}
+  @media(min-width:760px){.callbar{display:none}}
+</style>
+</head>
+<body>
+
+<div class="demo-bar">Demo draft — not the official website</div>
+
+<header>
+  <svg class="bolts" aria-hidden="true" preserveAspectRatio="none" viewBox="0 0 1200 500">
+    <defs><pattern id="bp" width="150" height="150" patternUnits="userSpaceOnUse" patternTransform="rotate(12)">
+      <path d="M82 18 L48 84 L72 84 L60 132 L104 62 L78 62 Z" fill="#f5a800"/>
+    </pattern></defs>
+    <rect width="1200" height="500" fill="url(#bp)"/>
+  </svg>
+  <div class="wrap">
+    <div class="topbar">
+      <div class="brand">
+        <div class="mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M13.5 2 L5 13.5 L10.5 13.5 L9 22 L18.5 9.5 L12.8 9.5 Z" fill="#14181f"/></svg>
+        </div>
+        <div>
+          <div class="name">Kodiak Electric</div>
+          <div class="sub">Fife, Washington</div>
+        </div>
+      </div>
+      <a class="top-call" href="tel:+12532104290">☎ (253) 210-4290</a>
+    </div>
+
+    <div class="hero">
+      <p class="place">Electrician · Fife, WA</p>
+      <h1>Power problems?<br/>Call <span class="amp">Kodiak</span> first.</h1>
+      <p class="lede">Generator installation and service, pool wiring, ceiling fans, lighting,
+        and troubleshooting &amp; repair — listed right here in Fife. One call gets you
+        straight to the electrician.</p>
+      <div class="cta-row">
+        <a class="btn btn-call" href="tel:+12532104290">☎ Call (253) 210-4290</a>
+        <a class="btn btn-ghost" href="#services">See services</a>
+      </div>
+      <p class="hero-note"><strong>Hours:</strong> directories disagree on listed hours — call to confirm before you plan around them.</p>
+    </div>
+  </div>
+  <div class="proposal">
+    <div class="wrap"><strong>Proposal mark:</strong> no verified logo or sign photo for this Fife business was found online,
+    so the bolt mark and colors above are a design proposal — ready to swap for the real sign the moment we have a photo of it.</div>
+  </div>
+</header>
+
+<main>
+  <section id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kick">What they do</p>
+        <h2>Services</h2>
+        <p>As listed for Kodiak Electric in Fife. Don&rsquo;t see your job here? Call and ask —
+          the list below is what directories show, not a limit on what they can take on.</p>
+      </div>
+      <div class="services">
+        <article class="svc">
+          <div class="icon"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="12" rx="2"/><path d="M13 9.5 L10 13.5 h2.4 L11.4 17 L15 12.4 h-2.4 Z"/></svg></div>
+          <h3>Generator Installation &amp; Service</h3>
+          <p>Backup power installed and serviced, so the lights, fridge, and furnace keep
+            running when the grid doesn&rsquo;t.</p>
+        </article>
+        <article class="svc">
+          <div class="icon"><svg viewBox="0 0 24 24"><path d="M2 17c2.5-2 5-2 7.5 0s5 2 7.5 0 3.5-1.6 5-.8"/><path d="M2 21c2.5-2 5-2 7.5 0s5 2 7.5 0 3.5-1.6 5-.8"/><path d="M7 13V5a2 2 0 0 1 4 0"/><path d="M14 13V5a2 2 0 0 1 4 0"/></svg></div>
+          <h3>Pool Wiring</h3>
+          <p>Wiring for pools and their equipment — pumps, heaters, and lighting done
+            with water and electricity safely apart.</p>
+        </article>
+        <article class="svc">
+          <div class="icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="2.2"/><path d="M12 9.8V4M13.9 13.1l4.8 2.8M10.1 13.1l-4.8 2.8M12 4h5M18.7 15.9l-2.5 4.3M5.3 15.9l2.5 4.3"/></svg></div>
+          <h3>Ceiling Fan Installation</h3>
+          <p>Ceiling fans hung, wired, and balanced — new installs and replacements
+            for the one that wobbles and hums.</p>
+        </article>
+        <article class="svc">
+          <div class="icon"><svg viewBox="0 0 24 24"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 1 3.5 10.9c-.7.5-1 1.2-1.1 2.1H9.6c-.1-.9-.4-1.6-1.1-2.1A6 6 0 0 1 12 3Z"/></svg></div>
+          <h3>Lighting Installation</h3>
+          <p>New lighting installed where you need it — fixtures, recessed cans,
+            and upgrades from the dim stuff you&rsquo;ve been putting up with.</p>
+        </article>
+        <article class="svc">
+          <div class="icon"><svg viewBox="0 0 24 24"><path d="M14.5 6.5a4 4 0 0 1 5.6-3.6l-3 3 1.4 2.4 3.4-.6a4 4 0 0 1-5.2 4.3L7 21.6a2 2 0 0 1-2.8-2.8l9.6-9.6a4 4 0 0 1 .7-2.7Z"/></svg></div>
+          <h3>Troubleshooting &amp; Repair</h3>
+          <p>Dead outlets, tripping breakers, mystery flickers — tracked down to the
+            cause and repaired, not just patched over.</p>
+        </article>
+        <article class="svc call-card">
+          <h3>Not sure what you need?</h3>
+          <p>Describe what&rsquo;s happening and ask. A quick call beats guessing with electricity.</p>
+          <a href="tel:+12532104290">☎ (253) 210-4290</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="reviews">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kick">What customers say</p>
+        <h2>Reviews</h2>
+      </div>
+      <div class="rating-line">
+        <span class="score">5.0</span>
+        <span class="stars" aria-label="5 out of 5 stars">★★★★★</span>
+        <span class="count">Review counts vary by directory (6–18) — call to confirm</span>
+      </div>
+      <blockquote class="quote">
+        <p>&ldquo;Good experience overall. The electrician was knowledgeable and didn&rsquo;t rush the job.&rdquo;</p>
+        <cite>Customer review via <a href="https://reviews.birdeye.com/kodiak-electric-166919660417559" target="_blank" rel="noopener">Birdeye</a></cite>
+      </blockquote>
+      <div class="flag-note">
+        <strong>Straight talk on the numbers:</strong> directories don&rsquo;t agree on this business.
+        Birdeye shows 5.0 across 18 reviews; another directory reports 5.0 across 6 Google reviews.
+        Rather than pick the bigger number and call it fact, this draft shows the range — the owner
+        can confirm the real count and which profile is theirs, and we&rsquo;ll lock it in.
+      </div>
+    </div>
+  </section>
+
+  <section id="visit">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kick">Get in touch</p>
+        <h2>Call or find them</h2>
+      </div>
+      <div class="visit-grid">
+        <div class="panel">
+          <h3>Kodiak Electric</h3>
+          <p class="big">922 66th Ave E<br/>Fife, WA 98424</p>
+          <p>Listed address in Fife. For most jobs the work happens at your place —
+            call first to talk through the job and set a time.</p>
+          <p><a class="inline" href="https://www.google.com/maps/dir/?api=1&amp;destination=922+66th+Ave+E,+Fife,+WA+98424" target="_blank" rel="noopener">Get directions →</a></p>
+          <p style="margin-top:18px"><a class="btn btn-call" href="tel:+12532104290">☎ Call (253) 210-4290</a></p>
+        </div>
+        <div class="panel">
+          <h3>Hours</h3>
+          <div class="hours-row"><span>Listed hours</span><span>Call to confirm</span></div>
+          <div class="hours-row"><span>One directory says</span><span>Daily, 8 AM – 8 PM</span></div>
+          <div class="hours-row"><span>Another says</span><span>Mon–Fri, 9 AM – 6 PM</span></div>
+          <p style="margin-top:16px">Two directories, two different schedules — and one of them
+            even lists a different phone number. This draft uses <strong>(253) 210-4290</strong> from
+            the main listing. Until the owner confirms, treat the hours above as unconfirmed
+            and call ahead.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="owner">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kick">For the owner</p>
+        <h2>Make this page yours</h2>
+        <p>This is a free demo draft built from public listings — nothing here is official until you say so.
+          Confirm a few things and it becomes a real homepage:</p>
+      </div>
+      <ul class="checks">
+        <li><strong>Your real logo &amp; sign</strong>
+          The bolt mark and colors are a labeled proposal. Send a photo of your truck, sign, or business card and we&rsquo;ll match it exact.</li>
+        <li><strong>The right phone number</strong>
+          Listings show both (253) 210-4290 and (253) 722-4739. Tell us which one rings you and every button on the page will use it.</li>
+        <li><strong>Your actual hours</strong>
+          Daily 8–8 or Mon–Fri 9–6 — directories claim both. Your real schedule replaces the &ldquo;call to confirm&rdquo; note.</li>
+        <li><strong>Licensing &amp; reviews</strong>
+          Nothing about licensing is claimed here because it couldn&rsquo;t be verified online. Confirm it, plus your true review count (directories say 6–18), and both go on the page.</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fbrand">Kodiak Electric · Fife, WA</div>
+    <p>Demo draft — not the official website. Built from public directory listings for the owner&rsquo;s review.
+      Not affiliated with any other business using the Kodiak Electric name.</p>
+    <p class="sources">Sources:
+      <a href="https://reviews.birdeye.com/kodiak-electric-166919660417559" target="_blank" rel="noopener">Birdeye listing</a> ·
+      <a href="https://electriciansnearme.us/washington/fife/kodiak-electric-6e64cb0c-35923" target="_blank" rel="noopener">ElectriciansNearMe listing</a>
+    </p>
+  </div>
+</footer>
+
+<nav class="callbar" aria-label="Quick actions">
+  <a class="c-call" href="tel:+12532104290">☎ Call Kodiak Electric</a>
+  <a class="c-dir" href="https://www.google.com/maps/dir/?api=1&amp;destination=922+66th+Ave+E,+Fife,+WA+98424" target="_blank" rel="noopener">Directions</a>
+</nav>
+
+</body>
+</html>
