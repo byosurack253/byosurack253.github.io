@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>CTL Repair LLC — Auto Repair in Fife, WA (Demo Draft)</title>
+<meta name="description" content="Demo draft homepage for CTL Repair LLC, auto repair at 6323 Pacific Hwy E, Fife, WA 98424. Diagnostics, brakes, oil changes, radiator and A/C repair. Call (253) 922-8996.">
+<meta name="theme-color" content="#232a31">
+<meta property="og:type" content="website">
+<meta property="og:title" content="CTL Repair LLC — Auto Repair in Fife, WA (Demo Draft)">
+<meta property="og:description" content="Demo draft homepage for CTL Repair LLC, auto repair at 6323 Pacific Hwy E, Fife, WA. Rated 4.5 out of 5 across 111 reviews. Call (253) 922-8996.">
+<meta property="og:locale" content="en_US">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AutoRepair",
+  "name": "CTL Repair LLC",
+  "description": "Auto repair and maintenance for a wide variety of vehicle makes and models in Fife, Washington.",
+  "telephone": "+1-253-922-8996",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "6323 Pacific Hwy E",
+    "addressLocality": "Fife",
+    "addressRegion": "WA",
+    "postalCode": "98424",
+    "addressCountry": "US"
+  },
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+    "opens": "08:30",
+    "closes": "17:00"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.5",
+    "reviewCount": "111"
+  }
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f4f5f6; --surface:#ffffff; --ink:#161a1e; --muted:#5b646d;
+  --steel:#232a31; --steel2:#2e3740; --accent:#e85d04; --accent-ink:#ffffff;
+  --line:#dde2e7; --star:#e85d04; --banner:#fff3e6; --banner-ink:#7a3a00;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#121619; --surface:#1b2127; --ink:#eef2f5; --muted:#a7b2bc;
+    --steel:#0d1114; --steel2:#161c21; --line:#2b343d; --banner:#3a270f; --banner-ink:#ffc98a; }
+}
+*{box-sizing:border-box} html{scroll-behavior:smooth}
+body{margin:0;font-family:Barlow,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;
+  padding-bottom:calc(72px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+@media(min-width:760px){body{padding-bottom:0}}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.demo-banner{background:var(--banner);color:var(--banner-ink);text-align:center;font-weight:600;font-size:.92rem;padding:10px 16px}
+header{background:var(--steel);color:#fff}
+.header-in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:16px;padding-bottom:16px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:14px}
+.mark{width:56px;height:56px;flex:0 0 56px;background:var(--accent);display:grid;place-items:center;
+  font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:1.35rem;letter-spacing:.02em;
+  clip-path:polygon(0 0,100% 0,100% 78%,78% 100%,0 100%)}
+.brand h1{font-family:"Barlow Condensed",sans-serif;font-size:2rem;line-height:1;margin:0;text-transform:uppercase;letter-spacing:.03em}
+.brand p{margin:2px 0 0;color:#c3ccd4;font-size:.92rem}
+.header-call{display:inline-flex;align-items:center;gap:9px;background:var(--accent);color:#fff;text-decoration:none;
+  font-weight:700;font-size:1.08rem;padding:13px 20px;border-radius:8px;min-height:48px}
+.hero{background:linear-gradient(160deg,var(--steel2),var(--steel) 65%);color:#fff;padding:44px 0 48px;
+  border-top:4px solid var(--accent)}
+.hero h2{font-family:"Barlow Condensed",sans-serif;font-size:clamp(2.4rem,7vw,4rem);line-height:1.02;margin:0 0 14px;text-transform:uppercase;max-width:14ch}
+.hero h2 em{font-style:normal;color:var(--accent)}
+.hero p.lead{font-size:1.15rem;color:#d5dce2;max-width:56ch;margin:0 0 24px}
+.hero-ctas{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:9px;text-decoration:none;font-weight:700;padding:15px 24px;border-radius:8px;min-height:52px;font-size:1.05rem}
+.btn-call{background:var(--accent);color:#fff}
+.btn-dir{background:transparent;color:#fff;border:2px solid #6b7885}
+.hero-meta{display:flex;gap:10px 26px;flex-wrap:wrap;margin-top:26px;color:#c3ccd4;font-weight:600}
+.hero-meta .stars{color:var(--star);letter-spacing:2px}
+section{padding:44px 0}
+section h3{font-family:"Barlow Condensed",sans-serif;font-size:2rem;text-transform:uppercase;margin:0 0 6px;letter-spacing:.02em}
+.sub{color:var(--muted);margin:0 0 24px;max-width:62ch}
+.services{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+.svc{background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:10px;padding:18px}
+.svc svg{width:30px;height:30px;stroke:var(--accent);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.svc h4{margin:10px 0 4px;font-size:1.08rem}
+.svc p{margin:0;color:var(--muted);font-size:.95rem}
+.call-strip{background:var(--steel);color:#fff;border-radius:12px;padding:26px;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.call-strip h4{font-family:"Barlow Condensed",sans-serif;font-size:1.7rem;margin:0;text-transform:uppercase}
+.call-strip p{margin:4px 0 0;color:#c3ccd4}
+.reviews{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:14px}
+.review{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:20px;display:flex;flex-direction:column;gap:10px}
+.review .stars{color:var(--star);letter-spacing:2px}
+.review blockquote{margin:0;font-size:1.02rem}
+.review figcaption{color:var(--muted);font-size:.88rem;margin-top:auto}
+.rating-line{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:20px}
+.rating-line .big{font-family:"Barlow Condensed",sans-serif;font-size:3rem;font-weight:800;line-height:1}
+.rating-line .stars{color:var(--star);font-size:1.3rem;letter-spacing:3px}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:700px){.visit{grid-template-columns:1fr}}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:22px}
+.panel h4{font-family:"Barlow Condensed",sans-serif;font-size:1.4rem;text-transform:uppercase;margin:0 0 12px}
+.panel address{font-style:normal;font-size:1.08rem;margin-bottom:14px}
+.hours{width:100%;border-collapse:collapse}
+.hours td{padding:7px 0;border-bottom:1px solid var(--line)}
+.hours td:last-child{text-align:right;font-weight:600}
+.hours tr.closed td{color:var(--muted)}
+.hours tr.today td{color:var(--accent);font-weight:700}
+.open-note{font-weight:700;margin:0 0 12px}
+footer{background:var(--steel);color:#c3ccd4;padding:30px 0 36px;font-size:.93rem}
+footer .fname{font-family:"Barlow Condensed",sans-serif;color:#fff;font-size:1.4rem;text-transform:uppercase;margin:0 0 6px}
+footer a{color:#fff}
+.sticky-call{position:fixed;left:0;right:0;bottom:0;z-index:20;display:flex;gap:10px;
+  padding:10px 14px calc(10px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+  background:var(--steel);border-top:3px solid var(--accent)}
+.sticky-call a{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;min-height:50px;
+  border-radius:8px;text-decoration:none;font-weight:700;font-size:1.05rem}
+.sticky-call .c{background:var(--accent);color:#fff}
+.sticky-call .d{border:2px solid #6b7885;color:#fff;flex:0 0 38%}
+@media(min-width:760px){.sticky-call{display:none}}
+svg.ic{width:20px;height:20px;fill:currentColor;flex:0 0 auto}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<div class="demo-banner">Demo draft — not the official website. Prepared as a mock design for the owner to review.</div>
+
+<header>
+  <div class="wrap header-in">
+    <div class="brand">
+      <div class="mark" aria-hidden="true">CTL</div>
+      <div>
+        <h1>CTL Repair LLC</h1>
+        <p>Auto repair &middot; Fife, Washington</p>
+      </div>
+    </div>
+    <a class="header-call" href="tel:+12539228996">
+      <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>
+      (253) 922-8996
+    </a>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <h2>Honest auto repair, <em>explained clearly.</em></h2>
+    <p class="lead">Drivers around Fife rate CTL Repair 4.5 out of 5 across 111 reviews — and the word that keeps coming up is <strong>trust</strong>: straight answers, fair prices, and repairs done right the first time.</p>
+    <div class="hero-ctas">
+      <a class="btn btn-call" href="tel:+12539228996">
+        <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>
+        Call (253) 922-8996
+      </a>
+      <a class="btn btn-dir" href="https://www.google.com/maps/dir/?api=1&amp;destination=CTL+Repair+LLC+6323+Pacific+Hwy+E+Fife+WA+98424" target="_blank" rel="noopener">Get directions</a>
+    </div>
+    <div class="hero-meta">
+      <span><span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span> 4.5 / 5 &middot; 111 reviews</span>
+      <span>6323 Pacific Hwy E, Fife</span>
+      <span>Mon&ndash;Fri 8:30 AM&ndash;5:00 PM</span>
+    </div>
+  </div>
+</div>
+
+<main>
+<section>
+  <div class="wrap">
+    <h3>Services</h3>
+    <p class="sub">Repair and maintenance for a wide variety of vehicle makes and models. Not sure what's wrong? Call and describe it — diagnosis is where every good repair starts.</p>
+    <div class="services">
+      <div class="svc">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M8 11h6M11 8v6"/></svg>
+        <h4>Diagnostics</h4><p>Find the real cause before parts get replaced.</p>
+      </div>
+      <div class="svc">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.5"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/></svg>
+        <h4>Brake services</h4><p>Brake repair customers call fairly priced.</p>
+      </div>
+      <div class="svc">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c3.5 4.2 6 7.6 6 10.5A6 6 0 0 1 6 13.5C6 10.6 8.5 7.2 12 3z"/></svg>
+        <h4>Oil changes</h4><p>Routine maintenance to keep your engine healthy.</p>
+      </div>
+      <div class="svc">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="7" width="16" height="12" rx="1"/><path d="M8 7V4M12 7V4M16 7V4M8 12h8M8 15.5h8"/></svg>
+        <h4>Radiator repair</h4><p>Cooling-system fixes — including the oddball ones other shops turn away.</p>
+      </div>
+      <div class="svc">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M5 6l14 12M19 6L5 18M12 3l-2 3M12 3l2 3M12 21l-2-3M12 21l2-3"/></svg>
+        <h4>Heating &amp; A/C repair</h4><p>Stay warm in winter and cool in summer.</p>
+      </div>
+      <div class="svc">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="7" cy="17" r="4"/><circle cx="17" cy="17" r="4"/><path d="M7 13V6h10v7M3 6h4M17 6h4"/></svg>
+        <h4>Alignment</h4><p>Straight tracking and even tire wear.</p>
+      </div>
+      <div class="svc">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a4.5 4.5 0 0 0-6 6L3 18v3h3l5.7-5.7a4.5 4.5 0 0 0 6-6l-3 3-2.5-.5-.5-2.5 3-3z"/></svg>
+        <h4>Body work</h4><p>Body repairs handled in-house alongside mechanical work.</p>
+      </div>
+      <div class="svc">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="8" width="15" height="9" rx="1"/><path d="M21 11v3M7 11v3M5.5 12.5h3M12 11l-1.5 2H13l-1.5 2"/></svg>
+        <h4>Battery replacement</h4><p>Testing and replacement when your car won't start.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="call-strip">
+      <div>
+        <h4>Car trouble? Talk to the shop first.</h4>
+        <p>One call gets you a straight answer on what it likely needs — no online forms, no waiting on a callback queue.</p>
+      </div>
+      <a class="btn btn-call" href="tel:+12539228996">Call (253) 922-8996</a>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <h3>What customers say</h3>
+    <div class="rating-line">
+      <span class="big">4.5</span>
+      <span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+      <span>out of 5 &middot; 111 reviews</span>
+    </div>
+    <div class="reviews">
+      <figure class="review">
+        <span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+        <blockquote>&ldquo;CTL Repair is the only place I feel I can 100% trust auto services. I have been a customer since 2000&hellip; and now CTL for the last several years.&rdquo;</blockquote>
+        <figcaption>Google review, via LocalityBiz listing</figcaption>
+      </figure>
+      <figure class="review">
+        <span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+        <blockquote>&ldquo;Today I had my son's car towed to this shop because it wouldn't start, and I'm so glad we came here. The team was honest, professional, and incredibly helpful&hellip; They quickly diagnosed the issue, explained everything clearly, and treated us with kindness and respect.&rdquo;</blockquote>
+        <figcaption>Google review, via Loc8NearMe listing</figcaption>
+      </figure>
+      <figure class="review">
+        <span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+        <blockquote>&ldquo;Passing through from out of town. Had serious engine problems. They fixed it quickly and got me on my way at a very reasonable price. Very friendly and helpful. HIGHLY RECOMMENDED!!&rdquo;</blockquote>
+        <figcaption>Google review, via LocalityBiz listing</figcaption>
+      </figure>
+      <figure class="review">
+        <span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+        <blockquote>&ldquo;I was towed to the nearest mechanic after my car shut off on I-5 in Tacoma. Immediately these guys made me feel at ease and I trusted I was in good hands. They troubleshot my situation and resolved it super quickly.&rdquo;</blockquote>
+        <figcaption>Google review, via LocalityBiz listing</figcaption>
+      </figure>
+      <figure class="review">
+        <span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+        <blockquote>&ldquo;CTL fixed my fluid bypass pipe on my 2006 Toyota Tacoma. Did a great job at a reasonable price&hellip; I really like these guys.&rdquo;</blockquote>
+        <figcaption>Google review, via LocalityBiz listing</figcaption>
+      </figure>
+      <figure class="review">
+        <span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+        <blockquote>&ldquo;I had a unique issue with my radiator, 2 shops before I came here didn't want to fix my car&hellip; CTL fixed it with no issue. They can think outside the box.&rdquo;</blockquote>
+        <figcaption>Google review, via LocalityBiz listing</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <h3>Visit the shop</h3>
+    <p class="sub">On Pacific Highway East in Fife — easy to reach from Tacoma, Milton, and I-5.</p>
+    <div class="visit">
+      <div class="panel">
+        <h4>Location &amp; contact</h4>
+        <address>CTL Repair LLC<br>6323 Pacific Hwy E<br>Fife, WA 98424</address>
+        <div class="hero-ctas">
+          <a class="btn btn-call" href="tel:+12539228996">Call (253) 922-8996</a>
+          <a class="btn" style="border:2px solid var(--line)" href="https://www.google.com/maps/dir/?api=1&amp;destination=CTL+Repair+LLC+6323+Pacific+Hwy+E+Fife+WA+98424" target="_blank" rel="noopener">Directions</a>
+        </div>
+      </div>
+      <div class="panel">
+        <h4>Hours</h4>
+        <p class="open-note" id="open-note"></p>
+        <table class="hours" id="hours-table">
+          <tr data-day="1"><td>Monday</td><td>8:30 AM – 5:00 PM</td></tr>
+          <tr data-day="2"><td>Tuesday</td><td>8:30 AM – 5:00 PM</td></tr>
+          <tr data-day="3"><td>Wednesday</td><td>8:30 AM – 5:00 PM</td></tr>
+          <tr data-day="4"><td>Thursday</td><td>8:30 AM – 5:00 PM</td></tr>
+          <tr data-day="5"><td>Friday</td><td>8:30 AM – 5:00 PM</td></tr>
+          <tr data-day="6" class="closed"><td>Saturday</td><td>Closed</td></tr>
+          <tr data-day="0" class="closed"><td>Sunday</td><td>Closed</td></tr>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="fname">CTL Repair LLC</p>
+    <p>6323 Pacific Hwy E, Fife, WA 98424 &middot; <a href="tel:+12539228996">(253) 922-8996</a> &middot; Mon&ndash;Fri 8:30 AM&ndash;5:00 PM</p>
+    <p>Demo draft — not the official website. This mock design was prepared for the owner to review; the CTL mark and colors shown are a proposal (no logo was found in the shop's online listings — happy to match your real sign instead). Hours, services, rating, and reviews are drawn from public directory listings and should be confirmed with the owner before launch.</p>
+  </div>
+</footer>
+
+<nav class="sticky-call" aria-label="Quick actions">
+  <a class="c" href="tel:+12539228996">
+    <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>
+    Call the shop
+  </a>
+  <a class="d" href="https://www.google.com/maps/dir/?api=1&amp;destination=CTL+Repair+LLC+6323+Pacific+Hwy+E+Fife+WA+98424" target="_blank" rel="noopener">Directions</a>
+</nav>
+
+<script>
+(function(){
+  var now=new Date(), day=now.getDay(), mins=now.getHours()*60+now.getMinutes();
+  var rows=document.querySelectorAll('#hours-table tr');
+  rows.forEach(function(r){ if(+r.getAttribute('data-day')===day) r.classList.add('today'); });
+  var note=document.getElementById('open-note'), open=510, close=1020, weekday=day>=1&&day<=5;
+  if(weekday&&mins>=open&&mins<close) note.textContent='Open now — closes 5:00 PM today.';
+  else if(weekday&&mins<open) note.textContent='Opens 8:30 AM today.';
+  else if(day===5||day===6) note.textContent='Closed for the weekend — opens Monday 8:30 AM.';
+  else if(day===0) note.textContent='Closed today — opens Monday 8:30 AM.';
+  else note.textContent='Closed now — opens 8:30 AM tomorrow.';
+})();
+</script>
+</body>
+</html>
