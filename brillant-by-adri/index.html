@@ -1,0 +1,499 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Brillant By Adri — Demo Draft | Beauty &amp; Nail Salon in Fife, WA</title>
+<meta name="description" content="Demo draft homepage for Brillant By Adri, a beauty and nail salon at 2400 62nd Ave E, Fife, WA. Classic lash extensions, lash lift, brow lamination, powder brows, and lip blushing." />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BeautySalon",
+  "name": "Brillant By Adri",
+  "description": "Beauty and nail salon in Fife, WA offering classic lash extensions, lash lift, brow lamination, powder brows, and lip blushing.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "2400 62nd Ave E",
+    "addressLocality": "Fife",
+    "addressRegion": "WA",
+    "postalCode": "98424",
+    "addressCountry": "US"
+  },
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Monday", "opens": "11:00", "closes": "18:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Tuesday", "opens": "11:00", "closes": "18:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Wednesday", "opens": "09:00", "closes": "18:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Thursday", "opens": "11:00", "closes": "18:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "09:00", "closes": "18:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "12:00", "closes": "18:00" }
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Services",
+    "itemListElement": [
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Classic lash extensions" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Lash lift" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Brow lamination" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Powder brows" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Lip blushing" } }
+    ]
+  }
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --plum:#2b1a26;
+    --plum-2:#3d2436;
+    --rose:#c98a9b;
+    --rose-soft:#e8c3cd;
+    --gold:#c9a35c;
+    --ink:#2b1a26;
+    --muted:#6f5a67;
+    --bg:#fdf6f7;
+    --surface:#ffffff;
+    --line:#ecd9de;
+    --banner-bg:#f5c542;
+    --banner-ink:#241a02;
+    --bar-bg:#2b1a26;
+    --bar-ink:#fdf6f7;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --ink:#f6e8ec;
+      --muted:#c4a7b2;
+      --bg:#1d1119;
+      --surface:#2b1a26;
+      --line:#4a3042;
+      --bar-bg:#160b13;
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+  body{
+    margin:0;
+    font-family:"Jost", system-ui, -apple-system, "Segoe UI", sans-serif;
+    background:var(--bg);
+    color:var(--ink);
+    line-height:1.55;
+    /* clear the sticky directions bar + host bottom chrome */
+    padding-bottom:calc(84px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+  }
+  a{color:inherit}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+
+  /* ---------- demo banner ---------- */
+  .demo-banner{
+    background:var(--banner-bg);
+    color:var(--banner-ink);
+    text-align:center;
+    font-weight:600;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    font-size:.82rem;
+    padding:12px 16px;
+  }
+
+  /* ---------- header ---------- */
+  header.site{
+    background:var(--plum);
+    color:#fdf6f7;
+  }
+  .site-bar{
+    display:flex;align-items:center;justify-content:space-between;gap:16px;
+    padding:16px 0;
+  }
+  .brand{display:flex;align-items:center;gap:14px;min-width:0}
+  .mark{
+    flex:0 0 auto;
+    width:52px;height:52px;border-radius:50%;
+    border:1.5px solid var(--gold);
+    display:grid;place-items:center;
+    font-family:"Cormorant Garamond", Georgia, serif;
+    font-size:1.7rem;font-weight:600;color:var(--rose-soft);
+    background:radial-gradient(circle at 32% 28%, #55324a, var(--plum-2) 70%);
+  }
+  .brand-name{
+    font-family:"Cormorant Garamond", Georgia, serif;
+    font-size:1.55rem;font-weight:600;letter-spacing:.02em;line-height:1.1;
+    white-space:nowrap;
+  }
+  .brand-sub{font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;color:var(--rose-soft)}
+  .nav-links{display:flex;align-items:center;gap:6px}
+  .nav-links a{
+    text-decoration:none;font-size:.92rem;letter-spacing:.08em;text-transform:uppercase;
+    padding:10px 12px;border-radius:999px;min-height:40px;display:inline-flex;align-items:center;
+  }
+  .nav-links a:hover{background:rgba(255,255,255,.08)}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:9px;
+    min-height:48px;padding:12px 26px;border-radius:999px;
+    font-family:inherit;font-size:1rem;font-weight:600;letter-spacing:.06em;
+    text-decoration:none;cursor:pointer;border:1.5px solid transparent;
+    transition:transform .15s ease, background .15s ease;
+  }
+  .btn:active{transform:scale(.98)}
+  .btn-rose{background:var(--rose);color:#2b1a26}
+  .btn-rose:hover{background:var(--rose-soft)}
+  .btn-ghost{background:transparent;color:#fdf6f7;border-color:rgba(253,246,247,.55)}
+  .btn-ghost:hover{border-color:#fdf6f7}
+  .btn-plum{background:var(--plum);color:#fdf6f7}
+  .btn-plum:hover{background:var(--plum-2)}
+  @media (prefers-color-scheme: dark){
+    .btn-plum{background:var(--rose);color:#2b1a26}
+    .btn-plum:hover{background:var(--rose-soft)}
+  }
+  .nav-cta{min-height:44px;padding:10px 20px}
+  @media (max-width:640px){
+    .nav-links a:not(.nav-cta){display:none}
+    .brand-name{font-size:1.3rem}
+    .mark{width:44px;height:44px;font-size:1.4rem}
+  }
+
+  /* ---------- hero ---------- */
+  .hero{
+    background:
+      radial-gradient(560px 320px at 88% -10%, rgba(201,138,155,.45), transparent 65%),
+      radial-gradient(480px 300px at -10% 110%, rgba(201,163,92,.28), transparent 65%),
+      linear-gradient(160deg, var(--plum-2), var(--plum) 62%);
+    color:#fdf6f7;
+    padding:64px 0 72px;
+    overflow:hidden;
+  }
+  .hero-eyebrow{
+    letter-spacing:.3em;text-transform:uppercase;font-size:.8rem;color:var(--rose-soft);
+    margin:0 0 14px;
+  }
+  .hero h1{
+    font-family:"Cormorant Garamond", Georgia, serif;
+    font-weight:600;
+    font-size:clamp(3rem, 11vw, 5.6rem);
+    line-height:1.02;margin:0 0 8px;
+  }
+  .hero h1 em{font-style:italic;color:var(--rose-soft)}
+  .hero-rule{width:84px;height:2px;background:var(--gold);margin:22px 0}
+  .hero p.lede{font-size:1.18rem;max-width:34rem;margin:0 0 30px;color:#f3dde4}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+  .proposal-note{
+    margin-top:34px;font-size:.88rem;color:#d9bcc6;max-width:36rem;
+    border:1px dashed rgba(232,195,205,.5);border-radius:12px;padding:12px 16px;
+  }
+  .proposal-note strong{color:#fdf6f7;letter-spacing:.06em;text-transform:uppercase;font-size:.78rem}
+
+  /* ---------- info strip ---------- */
+  .info-strip{background:var(--surface);border-bottom:1px solid var(--line)}
+  .info-grid{
+    display:grid;grid-template-columns:1fr 1fr;gap:0;
+  }
+  .info-cell{padding:22px 20px}
+  .info-cell + .info-cell{border-left:1px solid var(--line)}
+  .info-label{font-size:.76rem;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);margin:0 0 5px}
+  .info-value{font-size:1.08rem;font-weight:500;margin:0}
+  .info-value a{text-decoration-color:var(--rose);text-underline-offset:3px}
+  @media (max-width:560px){
+    .info-grid{grid-template-columns:1fr}
+    .info-cell + .info-cell{border-left:none;border-top:1px solid var(--line)}
+  }
+
+  /* ---------- sections ---------- */
+  section{padding:64px 0}
+  .section-head{max-width:40rem;margin-bottom:36px}
+  .section-head h2{
+    font-family:"Cormorant Garamond", Georgia, serif;
+    font-size:clamp(2.1rem, 6vw, 3rem);font-weight:600;line-height:1.1;margin:0 0 10px;
+  }
+  .section-head p{color:var(--muted);margin:0;font-size:1.05rem}
+
+  .services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  @media (max-width:820px){ .services-grid{grid-template-columns:1fr} }
+  .service-card{
+    background:var(--surface);border:1px solid var(--line);border-radius:18px;
+    padding:28px 26px;
+  }
+  .service-card h3{
+    font-family:"Cormorant Garamond", Georgia, serif;
+    font-size:1.7rem;font-weight:600;margin:0 0 4px;
+  }
+  .service-card .card-rule{width:44px;height:2px;background:var(--rose);margin:12px 0 16px}
+  .service-card ul{list-style:none;margin:0;padding:0}
+  .service-card li{
+    padding:11px 0;border-top:1px solid var(--line);
+    font-size:1.06rem;display:flex;align-items:baseline;gap:10px;
+  }
+  .service-card li::before{content:"✦";color:var(--gold);font-size:.8rem;flex:0 0 auto}
+  .services-note{margin-top:22px;color:var(--muted);font-size:.98rem}
+
+  /* ---------- hours + reviews ---------- */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}
+  @media (max-width:820px){ .split{grid-template-columns:1fr} }
+  .panel{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:28px 26px}
+  .panel h3{
+    font-family:"Cormorant Garamond", Georgia, serif;
+    font-size:1.7rem;font-weight:600;margin:0 0 16px;
+  }
+  table.hours{width:100%;border-collapse:collapse;font-size:1.02rem}
+  table.hours td{padding:10px 4px;border-top:1px solid var(--line)}
+  table.hours tr:first-child td{border-top:none}
+  table.hours td.time{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+  table.hours tr.today td{font-weight:600;color:var(--rose)}
+  @media (prefers-color-scheme: light){
+    table.hours tr.today td{color:#a85d73}
+  }
+  .today-tag{
+    display:inline-block;margin-left:8px;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;
+    background:var(--rose);color:#2b1a26;border-radius:999px;padding:2px 9px;vertical-align:2px;font-weight:600;
+  }
+  .panel .fine{color:var(--muted);font-size:.92rem;margin:16px 0 0}
+  .reviews-empty{text-align:left}
+  .stars{color:var(--gold);letter-spacing:.35em;font-size:1.15rem;margin:0 0 14px}
+  .reviews-empty p{margin:0 0 12px;font-size:1.04rem}
+  .reviews-empty p:last-child{margin-bottom:0;color:var(--muted)}
+
+  /* ---------- visit ---------- */
+  .visit{
+    background:
+      radial-gradient(520px 300px at 100% 0%, rgba(201,138,155,.4), transparent 65%),
+      linear-gradient(150deg, var(--plum-2), var(--plum) 65%);
+    color:#fdf6f7;border-radius:24px;padding:44px 34px;
+  }
+  .visit h2{
+    font-family:"Cormorant Garamond", Georgia, serif;
+    font-size:clamp(2.1rem,6vw,3rem);font-weight:600;margin:0 0 12px;line-height:1.1;
+  }
+  .visit address{font-style:normal;font-size:1.25rem;margin:0 0 8px}
+  .visit p{color:#e9cfd8;max-width:36rem;margin:0 0 26px}
+  @media (max-width:560px){ .visit{padding:34px 22px} }
+
+  footer{
+    border-top:1px solid var(--line);
+    padding:34px 0 10px;color:var(--muted);font-size:.94rem;
+  }
+  footer .foot-name{
+    font-family:"Cormorant Garamond", Georgia, serif;
+    font-size:1.35rem;color:var(--ink);font-weight:600;margin:0 0 6px;
+  }
+  footer p{margin:0 0 8px;max-width:44rem}
+
+  /* ---------- sticky directions bar ---------- */
+  .sticky-bar{
+    position:fixed;left:0;right:0;bottom:0;z-index:50;
+    background:var(--bar-bg);color:var(--bar-ink);
+    border-top:1px solid rgba(201,163,92,.45);
+    padding:12px 16px calc(12px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+  }
+  .sticky-inner{
+    max-width:1080px;margin:0 auto;
+    display:flex;align-items:center;justify-content:space-between;gap:16px;
+  }
+  .sticky-addr{font-size:.98rem;line-height:1.35;min-width:0}
+  .sticky-addr strong{display:block;font-size:1.02rem;letter-spacing:.02em}
+  .sticky-addr span{color:var(--rose-soft)}
+  .sticky-btn{
+    flex:0 0 auto;
+    display:inline-flex;align-items:center;justify-content:center;gap:9px;
+    min-height:52px;padding:13px 30px;border-radius:999px;
+    background:var(--rose);color:#2b1a26;text-decoration:none;
+    font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:.98rem;
+  }
+  .sticky-btn:active{transform:scale(.98)}
+  @media (max-width:560px){
+    .sticky-addr{display:none}
+    .sticky-btn{flex:1 1 auto;width:100%}
+  }
+</style>
+</head>
+<body>
+
+<div class="demo-banner">Demo draft — not the official website</div>
+
+<header class="site">
+  <div class="wrap site-bar">
+    <div class="brand">
+      <div class="mark" aria-hidden="true">B</div>
+      <div>
+        <div class="brand-name">Brillant By Adri</div>
+        <div class="brand-sub">Fife, Washington</div>
+      </div>
+    </div>
+    <nav class="nav-links" aria-label="Page sections">
+      <a href="#services">Services</a>
+      <a href="#hours">Hours</a>
+      <a href="#visit">Visit</a>
+      <a class="btn btn-rose nav-cta" href="https://www.google.com/maps/dir/?api=1&amp;destination=2400+62nd+Ave+E%2C+Fife%2C+WA+98424" target="_blank" rel="noopener">Directions</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <p class="hero-eyebrow">Beauty &amp; Nail Salon · Fife, WA</p>
+    <h1>Brillant<br /><em>By Adri</em></h1>
+    <div class="hero-rule" aria-hidden="true"></div>
+    <p class="lede">Lashes, brows, and lip blushing on 62nd Ave E in Fife — classic lash extensions, lash lifts, brow lamination, powder brows, and lip blushing.</p>
+    <div class="hero-actions">
+      <a class="btn btn-rose" href="https://www.google.com/maps/dir/?api=1&amp;destination=2400+62nd+Ave+E%2C+Fife%2C+WA+98424" target="_blank" rel="noopener">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 1 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.8"/></svg>
+        Get Directions
+      </a>
+      <a class="btn btn-ghost" href="#services">See Services</a>
+    </div>
+    <p class="proposal-note"><strong>Design proposal</strong><br />
+    The “B” mark and plum-and-rose colors on this demo are a proposal — no verified logo or sign photo for the salon was found publicly. They’re ready to swap for the salon’s real branding.</p>
+  </div>
+</div>
+
+<div class="info-strip">
+  <div class="wrap info-grid">
+    <div class="info-cell">
+      <p class="info-label">Find Us</p>
+      <p class="info-value"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=2400+62nd+Ave+E%2C+Fife%2C+WA+98424" target="_blank" rel="noopener">2400 62nd Ave E, Fife, WA 98424</a></p>
+    </div>
+    <div class="info-cell">
+      <p class="info-label">Today’s Listed Hours</p>
+      <p class="info-value" id="today-hours">See hours below</p>
+    </div>
+  </div>
+</div>
+
+<main>
+  <section id="services">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Services</h2>
+        <p>Brillant By Adri is listed as a beauty and nail salon in Fife. These are the services named in its public listing.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card">
+          <h3>Lashes</h3>
+          <div class="card-rule" aria-hidden="true"></div>
+          <ul>
+            <li>Classic lash extensions</li>
+            <li>Lash lift</li>
+          </ul>
+        </div>
+        <div class="service-card">
+          <h3>Brows</h3>
+          <div class="card-rule" aria-hidden="true"></div>
+          <ul>
+            <li>Brow lamination</li>
+            <li>Powder brows</li>
+          </ul>
+        </div>
+        <div class="service-card">
+          <h3>Lips</h3>
+          <div class="card-rule" aria-hidden="true"></div>
+          <ul>
+            <li>Lip blushing</li>
+          </ul>
+        </div>
+      </div>
+      <p class="services-note">No public price list or booking link was found for the salon, so none is shown here. Stop by in person to ask about the full menu, pricing, and appointments.</p>
+    </div>
+  </section>
+
+  <section id="hours" style="padding-top:0">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Hours &amp; Reviews</h2>
+        <p>Hours below come from the salon’s public place listing. Sunday isn’t listed — visit to confirm before heading over.</p>
+      </div>
+      <div class="split">
+        <div class="panel">
+          <h3>Listed Hours</h3>
+          <table class="hours" aria-label="Listed opening hours">
+            <tbody>
+              <tr data-day="1"><td>Monday</td><td class="time">11:00 AM – 6:00 PM</td></tr>
+              <tr data-day="2"><td>Tuesday</td><td class="time">11:00 AM – 6:00 PM</td></tr>
+              <tr data-day="3"><td>Wednesday</td><td class="time">9:00 AM – 6:00 PM</td></tr>
+              <tr data-day="4"><td>Thursday</td><td class="time">11:00 AM – 6:00 PM</td></tr>
+              <tr data-day="5"><td>Friday</td><td class="time">9:00 AM – 6:00 PM</td></tr>
+              <tr data-day="6"><td>Saturday</td><td class="time">12:00 PM – 6:00 PM</td></tr>
+              <tr data-day="0"><td>Sunday</td><td class="time">Not listed</td></tr>
+            </tbody>
+          </table>
+          <p class="fine">From the public place listing — hours can change, so confirm in person, especially on Sunday.</p>
+        </div>
+        <div class="panel reviews-empty">
+          <h3>Reviews</h3>
+          <p class="stars" aria-hidden="true">☆ ☆ ☆ ☆ ☆</p>
+          <p><strong>No public reviews found yet.</strong></p>
+          <p>We couldn’t find published customer reviews for Brillant By Adri, so this demo doesn’t invent any. This space is ready for real client reviews once they’re available to feature.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="visit" style="padding-top:0">
+    <div class="wrap">
+      <div class="visit">
+        <h2>Visit the Salon</h2>
+        <address>2400 62nd Ave E<br />Fife, WA 98424</address>
+        <p>No public phone number is listed for Brillant By Adri, so the surest way to reach the salon is in person. Tap below for turn-by-turn directions.</p>
+        <a class="btn btn-rose" href="https://www.google.com/maps/dir/?api=1&amp;destination=2400+62nd+Ave+E%2C+Fife%2C+WA+98424" target="_blank" rel="noopener">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 1 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.8"/></svg>
+          Get Directions
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="foot-name">Brillant By Adri</p>
+    <p>2400 62nd Ave E, Fife, WA 98424 · Beauty &amp; nail salon</p>
+    <p><strong>Demo draft — not the official website.</strong> This mock homepage was prepared to show what a finished site could look like. The logo mark and colors are a design proposal, services and hours come from the salon’s public listing, and no public phone number, prices, or reviews were found to include.</p>
+  </div>
+</footer>
+
+<div class="sticky-bar">
+  <div class="sticky-inner">
+    <div class="sticky-addr">
+      <strong>Brillant By Adri</strong>
+      <span>2400 62nd Ave E, Fife, WA 98424</span>
+    </div>
+    <a class="sticky-btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=2400+62nd+Ave+E%2C+Fife%2C+WA+98424" target="_blank" rel="noopener">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 1 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.8"/></svg>
+      Directions
+    </a>
+  </div>
+</div>
+
+<script>
+  (function () {
+    var listed = {
+      0: null,               /* Sunday: not listed */
+      1: "11:00 AM – 6:00 PM",
+      2: "11:00 AM – 6:00 PM",
+      3: "9:00 AM – 6:00 PM",
+      4: "11:00 AM – 6:00 PM",
+      5: "9:00 AM – 6:00 PM",
+      6: "12:00 PM – 6:00 PM"
+    };
+    var names = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+    var today = new Date().getDay();
+
+    var row = document.querySelector('table.hours tr[data-day="' + today + '"]');
+    if (row) {
+      row.classList.add("today");
+      var tag = document.createElement("span");
+      tag.className = "today-tag";
+      tag.textContent = "Today";
+      row.cells[0].appendChild(tag);
+    }
+
+    var el = document.getElementById("today-hours");
+    if (el) {
+      el.textContent = listed[today]
+        ? names[today] + ": " + listed[today]
+        : names[today] + ": not listed — visit to confirm";
+    }
+  })();
+</script>
+</body>
+</html>
